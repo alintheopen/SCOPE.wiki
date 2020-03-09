@@ -10,8 +10,8 @@
 [Breaking Good Project](https://github.com/alintheopen/SCOPE/wiki/Breaking-Good)
 
 # Events/Community Involvement
-[Upcoming Events](https://github.com/kym834/Template_SCOPE/wiki/Upcoming-Events)
+[Upcoming Events](https://github.com/alintheopen/SCOPE/wiki/Upcoming-Events)
 
-[Past Events](https://github.com/kym834/Template_SCOPE/wiki/Past-Events)
+[Past Events](https://github.com/alintheopen/SCOPE/wiki/Past-Events)
 # Publications
 [List of Our Publications](https://github.com/alintheopen/SCOPE/wiki/List-of-Our-Publications)
