@@ -1,0 +1,1 @@
+A list of past events that SCOPE have been involved in.
