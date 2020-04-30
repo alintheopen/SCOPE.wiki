@@ -5,9 +5,16 @@
 
 [Join our Team](https://github.com/alintheopen/SCOPE/wiki/Join-Our-Team)
 # Projects
+[Breaking Good Project](https://github.com/alintheopen/SCOPE/wiki/Breaking-Good)
+
+[Research Study: Public perceptions during the COVID 19 pandemic](https://github.com/alintheopen/SCOPE/wiki/Research-Study:-Public-perceptions-during-the-COVID-19-pandemic)
+
 [Research Study: Perception, Comprehension and Implementation: Confidence in Communicating STEM Among Early Childhood Educators](https://github.com/alintheopen/SCOPE/wiki/Research-Study:-Perception,-Comprehension-and-Implementation:-Confidence-in-Communicating-STEM-Among-Early-Childhood-Educators)
 
-[Breaking Good Project](https://github.com/alintheopen/SCOPE/wiki/Breaking-Good)
+
+
+
+
 
 # Events/Community Involvement
 [Upcoming Events](https://github.com/alintheopen/SCOPE/wiki/Upcoming-Events)
