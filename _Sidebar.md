@@ -9,6 +9,9 @@
 
 [Research Study: Public perceptions during the COVID 19 pandemic](https://github.com/alintheopen/SCOPE/wiki/Research-Study:-Public-perceptions-during-the-COVID-19-pandemic)
 
+[Research Studey: Public Perceptions of Science and Experiences of Online Science Events]
+(https://github.com/alintheopen/SCOPE/wiki/Research-Study:-Public-Perceptions-of-Science-and-Experiences-of-Online-Science-Events)
+
 [Research Study: Perception, Comprehension and Implementation: Confidence in Communicating STEM Among Early Childhood Educators](https://github.com/alintheopen/SCOPE/wiki/Research-Study:-Perception,-Comprehension-and-Implementation:-Confidence-in-Communicating-STEM-Among-Early-Childhood-Educators)
 
 
