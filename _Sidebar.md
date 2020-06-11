@@ -8,6 +8,8 @@
 # Projects
 [Breaking Good Project](https://github.com/alintheopen/SCOPE/wiki/Breaking-Good)
 
+[Research Study: What are teachers missing? Assessing availability and quality of educational resources within high school science classrooms in Australia to develop teaching tools](https://github.com/alintheopen/SCOPE/wiki/Research-Study:-What-are-teachers-missing%3F-Assessing-availability-and-quality-of-educational-resources-within-high-school-science-classrooms-in-Australia-to-develop-teaching-tools)
+
 [Research Study: Public perceptions during the COVID 19 pandemic](https://github.com/alintheopen/SCOPE/wiki/Research-Study:-Public-perceptions-during-the-COVID-19-pandemic)
 
 [Research Study: Public Perceptions of Science and Experiences of Online Science Events](https://github.com/alintheopen/SCOPE/wiki/Research-Study:-Public-Perceptions-of-Science-and-Experiences-of-Online-Science-Events)
