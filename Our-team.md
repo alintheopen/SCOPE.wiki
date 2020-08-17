@@ -13,3 +13,9 @@ Kymberley is primarily involved in the Breaking Good Project. As a coordinator s
 
 
 Ellie is a science communicator and museum educator, with a research focus on experiences and expectations of science within the museum context. Her research aims to demonstrate the capacity of science communication to achieve non-science related goals, and finding innovative ways to make science meaningful and accessible for non-scientifically inclined audiences. Her PhD is exploring how to communicate ‘bad science news’, such as climate change, in a way that builds communities.
+
+
+### Genevieve Firmer
+
+
+Before joining the SCOPE team, Genevieve worked as a science teacher (specialising in senior chemistry and biology) and senior curriculum coordinator in the Northern Territory. Her research centres around creating an open-access platform which allows secondary chemistry teachers and researchers to access, share and peer-review evidence-based learning and assessment resources. Genevieve is passionate about making learning fun and relevant to her students through meaningful hands-on activities, student-directed project-based learning and giving students opportunities to engage with genuine scientific inquiry. She wants to learn more about creating positive learning environment for Aboriginal and Torres Strait Islander students in particular, and find ways to meaningfully bring Aboriginal and Torres Strait histories and cultures into the science curriculum. Outside of her professional life, you can usually find Genevieve four-wheel driving, camping, hiking, climbing - or just reading at home all day.
