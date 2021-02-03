@@ -17,7 +17,7 @@ Main results
 
 Laboratory equipment and school facilities access: 
 
-The most salient differences in this category were between government (G) and non-government (NG) sector schools, with non-government schools have significantly more equipment to teach with. The largest differences arose in advanced glassware (G: 52.3%, NG: 76.5%), computer/laptops (G: 64.8%, NG: 88.9%), experimental devices (G: 51.2% NG: 80.4%), fume-hoods (G: 62.7%, NG: 80.4%), and laboratory technicians (G: 74.4%, NG: 90.2%). This trend was similar but weaker when comparing metropolitan to rural regional and remote schools. 
+The most salient differences in this category were between government (G) and non-government (NG) sector schools, with non-government schools have significantly more equipment to teach with. The largest differences arose in advanced glassware (G: 52.3%, NG: 76.5%), computer/laptops (G: 64.8%, NG: 88.9%), experimental devices (G: 51.2% NG: 80.4%), fume-hoods (G: 62.7%, NG: 80.4%), and laboratory technicians (G: 74.4%, NG: 90.2%). This trend was similar but weaker when comparing metropolitan to rural, regional, and remote schools. 
 
 Class size: 
 
