@@ -2,7 +2,7 @@
 
 Chief Investigator Associate Professor Alice Motion, School of Chemistry, University of Sydney alice.motion@sydney.edu.au
 
-Co-Investigators Sebastian Leach, Chemistry Honours Student, School of Chemistry, University of Sydney; Dr Yaela Golumbic, School of Chemistry, University of Sydney
+Co-Investigators Sebastian Leach, Chemistry Honours Student (now graduate), School of Chemistry, University of Sydney; Dr Yaela Golumbic, School of Chemistry, University of Sydney
 
 **Research lay summary** 
 
