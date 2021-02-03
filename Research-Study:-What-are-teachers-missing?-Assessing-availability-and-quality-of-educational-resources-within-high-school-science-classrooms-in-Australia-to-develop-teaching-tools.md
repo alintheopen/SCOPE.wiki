@@ -8,7 +8,7 @@ Co-Investigators Sebastian Leach, Chemistry Honours Student, School of Chemistry
 
 Demographic Break down
 
-The survey received 221 total responses with 78 of those incomplete, totally 143 complete responses. 
+The survey received 221 total responses with 78 of those incomplete, totalling 143 complete responses. 
 Within these responses 76.2% of the teachers identified as female, the remaining male. 31.5% held a Bachelor’s, 25.9% a graduate diploma, 7.0% an Honour’s degree, 28.0% a Master’s degree, and 7.7% a PhD. 60.1% of teachers were at public schools, 24.5% at private, 11.2% at independent, and 4.2% at other. 66.5% of the teachers were located in metropolitan areas, while the remaining 33.5% were at regional, rural, or remote schools. 
 The demographic data was used to compare subsequent questions relating to access to laboratory teaching equipment, facilities, class size, teaching methods, and other classroom circumstances. 
 Responses were explored both quantitatively and qualitatively, i.e., through statistics or open ended response questions. 
