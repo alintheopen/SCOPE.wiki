@@ -1,4 +1,4 @@
-**Details of the results of our research study:** What are teachers missing? Assessing availability and quality of educational resources within high school science classrooms in Australia to develop teaching tools 
+**Summary of the results of our research study:** What are teachers missing? Assessing availability and quality of educational resources within high school science classrooms in Australia to develop teaching tools 
 
 Chief Investigator Associate Professor Alice Motion, School of Chemistry, University of Sydney alice.motion@sydney.edu.au
 
