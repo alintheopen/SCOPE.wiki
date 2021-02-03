@@ -15,11 +15,11 @@ Responses were explored both quantitatively and qualitatively, i.e., through sta
 
 **Main results**
 
-_Laboratory equipment and school facilities access: _
+_Laboratory equipment and school facilities access:_
 
 The most salient differences in this category were between government (G) and non-government (NG) sector schools, with non-government schools having significantly more equipment to teach with. The largest differences arose in advanced glassware (G: 52.3%, NG: 76.5%), computer/laptops (G: 64.8%, NG: 88.9%), experimental devices (G: 51.2% NG: 80.4%), fume-hoods (G: 62.7%, NG: 80.4%), and laboratory technicians (G: 74.4%, NG: 90.2%). This trend was similar but weaker when comparing metropolitan to rural, regional, and remote schools. 
 
-_Class size: _
+_Class size:_
 
 Class size is particularly important in the science classroom as it may influence both the access to resources for the students and teachers, as well as the individual feedback a teacher can provide. HS science teachers at government schools had significantly larger class sizes than those at non-government schools. 
 Specifically when contrasting appropriateness for class size in teaching practical and non-practical classes, teachers felt that their class size was significantly less appropriate for teaching practical classes. This indicated a unique interaction with practical classes and class sizes in science. 
