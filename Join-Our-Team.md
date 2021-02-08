@@ -4,7 +4,7 @@ Email: alice.motion@sydney.edu.au
 Twitter: @all_isee
 
 
-**OPPORTUNITIESs**
+**OPPORTUNITIES**
 
 None currently advertised but watch this space :)
 
