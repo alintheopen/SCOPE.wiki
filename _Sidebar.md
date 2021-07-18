@@ -25,5 +25,9 @@
 [Upcoming Events](https://github.com/alintheopen/SCOPE/wiki/Upcoming-Events)
 
 [Past Events](https://github.com/alintheopen/SCOPE/wiki/Past-Events)
+
 # Publications
 [List of Our Publications](https://github.com/alintheopen/SCOPE/wiki/List-of-Our-Publications)
+
+
+# Resources
