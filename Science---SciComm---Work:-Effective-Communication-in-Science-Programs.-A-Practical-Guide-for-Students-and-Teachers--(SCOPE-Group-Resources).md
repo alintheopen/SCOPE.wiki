@@ -1,4 +1,4 @@
-### Members (and honorary members) of the SCOPE Group have contributed three chapters to a new science communication book set for publication in late 2021. 
+_**Members (and honorary members) of the SCOPE Group have contributed three chapters to a new science communication book set for publication in late 2021. **_
 
 _Science + SciComm + Work: Effective Communication in Science Programs. A Practical Guide for Students and Teachers_ is edited by Professor Susan Rowland and Associate Professor Louise Kuchel from The University of Queensland.
 
@@ -8,13 +8,15 @@ A brief paragraph from the Prof Rowland and A/Prof Kuchel's Website is found bel
 
 Once published, we'll share a link to the book but all resources created to support each of the chapters can be found below and freely accessed or used by others under a CCBY license.
 
-### Chapter Resources
+## Chapter Resources
 
-**Finding your authentic voice**
-`Alice Motion` and Ellie Downing
+### Finding your authentic voice
+**Alice Motion** and Ellie Downing
 
 
-**Put the slides to one side – replacing static slide with a prop**
+### Put the slides to one side – replacing static slide with a prop
+**Alice Motion**, Tom Gordon and Siegbert Schmid
  
 
-**One-line stories as connections between slides**
+### One-line stories as connections between slides
+**Alice Motion**, Yaela Golumbic, Reyne Pullen and Peter Rutledge
