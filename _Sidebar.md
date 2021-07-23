@@ -31,4 +31,4 @@
 
 
 # Resources
-[Science SciComm Work: Effective Communication in Science Programs. A Practical Guide for Students and Teachers] (https://github.com/alintheopen/SCOPE/wiki/Science---SciComm---Work:-Effective-Communication-in-Science-Programs.-A-Practical-Guide-for-Students-and-Teachers--(SCOPE-Group-Resources)
+[Science SciComm Work: Effective Communication in Science Programs. A Practical Guide for Students and Teachers](https://github.com/alintheopen/SCOPE/wiki/Science---SciComm---Work:-Effective-Communication-in-Science-Programs.-A-Practical-Guide-for-Students-and-Teachers--(SCOPE-Group-Resources)
