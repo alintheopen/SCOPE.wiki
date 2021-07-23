@@ -21,4 +21,4 @@ All resources created to support each our chapters can be found below and freely
 ### One-line stories as connections between slides
 **Alice Motion**, Yaela Golumbic, Reyne Pullen and Peter Rutledge
 
-[Worksheet: Short, Sharp Science Stories](From your experiences, what do you perceive to be the major advantages of using citizen science programs for education?)
+[Worksheet: Short, Sharp Science Stories](https://docs.google.com/document/d/1utGOH4wgOQ7N1jOjU7o3TesBDxAOfZETeFFAB9AsUBA/edit#)
