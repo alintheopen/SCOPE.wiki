@@ -28,7 +28,11 @@ All resources created to support each our chapters can be found below and freely
 
 Some examples of props or demonstrations that we like:
 
-Cool Chemistry Series - Alice Motion (nee Williamson) for the University of Sydney
+**How To Understand the Black Hole Image - Derek Muller, Veritasium**
+
+[Video](https://www.youtube.com/watch?v=zUyH3XhpLTo&ab_channel=Veritasium)
+
+**Cool Chemistry Series - Alice Motion (nee Williamson) for the University of Sydney**
 
 [Part 1](https://www.youtube.com/watch?v=ckgDCCP51XQ&ab_channel=TheUniversityofSydney)
 
@@ -43,5 +47,7 @@ Cool Chemistry Series - Alice Motion (nee Williamson) for the University of Sydn
 [Part 6](https://www.youtube.com/watch?v=dfs_Avobe9Y&ab_channel=TheUniversityofSydney)
 
 [Part 7](https://www.youtube.com/watch?v=oG6dXCC6ves&ab_channel=TheUniversityofSydney)
+
+
 
  
