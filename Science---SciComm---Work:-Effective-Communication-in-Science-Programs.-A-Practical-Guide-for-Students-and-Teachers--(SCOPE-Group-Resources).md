@@ -25,3 +25,23 @@ All resources created to support each our chapters can be found below and freely
 
 ### Put the slides to one side – replacing static slide with a prop
 **Alice Motion**, Tom Gordon and Siegbert Schmid
+
+Some examples of props or demonstrations that we like:
+
+Cool Chemistry Series - Alice Motion (nee Williamson) for the University of Sydney
+[Part 1](https://www.youtube.com/watch?v=ckgDCCP51XQ&ab_channel=TheUniversityofSydney)
+[Part 2](https://www.youtube.com/watch?v=MY7QorLIWvE&ab_channel=TheUniversityofSydney)
+[Part 3](https://www.youtube.com/watch?v=BUXk2YwLZss&ab_channel=TheUniversityofSydney)
+[Part 4](https://www.youtube.com/watch?v=EsdRrvJ0_b8&ab_channel=TheUniversityofSydney)
+
+ 
+
+https://www.youtube.com/watch?v=tjAfslAI2l4&ab_channel=TheUniversityofSydney
+
+ 
+
+https://www.youtube.com/watch?v=dfs_Avobe9Y&ab_channel=TheUniversityofSydney
+
+https://www.youtube.com/watch?v=oG6dXCC6ves&ab_channel=TheUniversityofSydney
+
+ 
