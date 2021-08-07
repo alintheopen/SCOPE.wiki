@@ -46,15 +46,14 @@ _e.g. use of a prop for emphasis of talk message_
 
 [Video](https://www.npr.org/2019/07/11/734031425/of-little-details-and-lunar-dust-preserving-neil-armstrongs-apollo-11-spacesuit)
 
-_e.g.Neil Armstrong's Apollo 11 Spacesuit as an artefact_
+_e.g. Neil Armstrong's Apollo 11 Spacesuit as an artefact_
 
 **Element Collector - Periodic Table of Videos**
+_e.g. samples of the elements of the periodic table_
 
 [Video](https://www.youtube.com/watch?v=G9rH20lOE1c&ab_channel=PeriodicVideos)
 
-**How To Understand the Black Hole Image - Derek Muller, Veritasium**
-
-[Video](https://www.youtube.com/watch?v=zUyH3XhpLTo&ab_channel=Veritasium)
+### Demonstrations
 
 **Calculating Pi with Real Pies - Matt Parker, Numberphile**
 
@@ -79,6 +78,13 @@ _e.g.Neil Armstrong's Apollo 11 Spacesuit as an artefact_
 [Part 6](https://www.youtube.com/watch?v=dfs_Avobe9Y&ab_channel=TheUniversityofSydney)
 
 [Part 7](https://www.youtube.com/watch?v=oG6dXCC6ves&ab_channel=TheUniversityofSydney)
+
+### Models
+
+**How To Understand the Black Hole Image - Derek Muller, Veritasium**
+
+[Video](https://www.youtube.com/watch?v=zUyH3XhpLTo&ab_channel=Veritasium)
+
 
 
 
