@@ -28,7 +28,7 @@ All resources created to support each our chapters can be found below and freely
 
 Some examples of the use of props, demonstrations or models to communicate science:
 
-### PROPS
+### Props
 
 **Water - Liquid Awesome: Crash Course Biology #2 - Hank Green**
 
