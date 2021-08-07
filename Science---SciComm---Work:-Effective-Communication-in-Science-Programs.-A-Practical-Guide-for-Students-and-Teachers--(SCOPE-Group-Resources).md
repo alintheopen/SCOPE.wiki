@@ -28,7 +28,7 @@ All resources created to support each our chapters can be found below and freely
 
 Some examples of the use of props, demonstrations or models to communicate science:
 
-**PROPS**
+##**PROPS**
 
 **Water - Liquid Awesome: Crash Course Biology #2 - Hank Green**
 
@@ -36,16 +36,21 @@ Some examples of the use of props, demonstrations or models to communicate scien
 
 _e.g. the use of costume and water glass as a prop at the start of the video_
 
-**Breaking the Wall of the ‚Climate Change is not real‘ Bubble - Stephanie Okeyo, Falling Walls Engage, 2019 **
+**Breaking the Wall of the ‚Climate Change is not real‘ Bubble - Stephanie Okeyo, Falling Walls Engage, 2019**
 
 [Video](https://www.youtube.com/watch?v=9ShTwYVLVqs&ab_channel=FallingWallsFoundation)
 
 _e.g. use of a prop for emphasis of talk message_
 
-**Of Little Details And Lunar Dust: Preserving Neil Armstrong's Apollo 11 Spacesuit - NPR ** 
-e.g.
+**Of Little Details And Lunar Dust: Preserving Neil Armstrong's Apollo 11 Spacesuit - NPR** 
 
-**Element Collector - Periodic Table of Video**
+[Video](https://www.npr.org/2019/07/11/734031425/of-little-details-and-lunar-dust-preserving-neil-armstrongs-apollo-11-spacesuit)
+
+_e.g.Neil Armstrong's Apollo 11 Spacesuit as an artefact_
+
+**Element Collector - Periodic Table of Videos**
+
+[Video](https://www.youtube.com/watch?v=G9rH20lOE1c&ab_channel=PeriodicVideos)
 
 **How To Understand the Black Hole Image - Derek Muller, Veritasium**
 
