@@ -66,6 +66,10 @@ _e.g. samples of the elements of the periodic table_
 
 [Video](https://www.youtube.com/watch?v=kStpU1bU-oc&list=PLbnrZHfNEDZyfUXqroIlSf2hOznnThqM0&t=39s&ab_channel=TheRoyalInstitution)
 
+**The Royal Institution YouTube Channel**
+
+[RI YouTube Channel](https://www.youtube.com/channel/UCYeF244yNGuFefuFKqxIAXw)
+
 **Cool Chemistry Series - Alice Motion (nee Williamson) for the University of Sydney**
 
 [Part 1](https://www.youtube.com/watch?v=ckgDCCP51XQ&ab_channel=TheUniversityofSydney)
