@@ -90,6 +90,13 @@ _e.g. samples of the elements of the periodic table_
 
 [Website](https://snatoms.com/)
 
+## Create your own (inspirations shared below):
+
+[Classic chemistry demonstrations (Royal Society of Chemistry)](https://edu.rsc.org/resources/collections/classic-chemistry-demonstrations)
+
+[Do Try This At Home (Institute of Physics)](https://www.iop.org/explore-physics/at-home#gref)
+
+[Science at Home - Royal Society of Biology](https://www.rsb.org.uk/get-involved/biology-for-all/science-at-home/zone-1-the-world-around-us/zone-1-experiments-to-try-at-home)
 
 
  
