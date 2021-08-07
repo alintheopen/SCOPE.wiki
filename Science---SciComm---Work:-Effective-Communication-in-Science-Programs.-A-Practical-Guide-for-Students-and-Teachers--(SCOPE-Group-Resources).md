@@ -26,7 +26,22 @@ All resources created to support each our chapters can be found below and freely
 ### Put the slides to one side – replacing static slide with a prop
 **Alice Motion**, Tom Gordon and Siegbert Schmid
 
-Some examples of the use of props or demonstration to communicate science:
+Some examples of the use of props, demonstrations or models to communicate science:
+
+**PROPS**
+
+**Water - Liquid Awesome: Crash Course Biology #2 - Hank Green**
+[https://www.youtube.com/watch?v=HVT3Y3_gHGg&ab_channel=CrashCourse](Video)
+_e.g. the use of costume and water glass as a prop at the start of the video_
+
+**Breaking the Wall of the ‚Climate Change is not real‘ Bubble - Stephanie Okeyo, Falling Walls Engage, 2019 **
+
+_e.g. use of a prop for emphasis of talk message_
+
+**Of Little Details And Lunar Dust: Preserving Neil Armstrong's Apollo 11 Spacesuit - NPR ** 
+e.g.
+
+**Element Collector - Periodic Table of Video**
 
 **How To Understand the Black Hole Image - Derek Muller, Veritasium**
 
