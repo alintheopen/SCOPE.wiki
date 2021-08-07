@@ -31,11 +31,15 @@ Some examples of the use of props, demonstrations or models to communicate scien
 **PROPS**
 
 **Water - Liquid Awesome: Crash Course Biology #2 - Hank Green**
+
 [Video](https://www.youtube.com/watch?v=HVT3Y3_gHGg&ab_channel=CrashCourse)
+
 _e.g. the use of costume and water glass as a prop at the start of the video_
 
 **Breaking the Wall of the ‚Climate Change is not real‘ Bubble - Stephanie Okeyo, Falling Walls Engage, 2019 **
+
 [Video](https://www.youtube.com/watch?v=9ShTwYVLVqs&ab_channel=FallingWallsFoundation)
+
 _e.g. use of a prop for emphasis of talk message_
 
 **Of Little Details And Lunar Dust: Preserving Neil Armstrong's Apollo 11 Spacesuit - NPR ** 
