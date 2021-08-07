@@ -49,6 +49,7 @@ _e.g. use of a prop for emphasis of talk message_
 _e.g. Neil Armstrong's Apollo 11 Spacesuit as an artefact_
 
 **Element Collector - Periodic Table of Videos**
+
 _e.g. samples of the elements of the periodic table_
 
 [Video](https://www.youtube.com/watch?v=G9rH20lOE1c&ab_channel=PeriodicVideos)
