@@ -26,6 +26,8 @@ All resources created to support each our chapters can be found below and freely
 ## Put the slides to one side – replacing static slide with a prop
 **Alice Motion**, Tom Gordon and Siegbert Schmid
 
+Worksheet 4: Put the slides to one side
+
 Some examples of the use of props, demonstrations or models to communicate science:
 
 ### Props
