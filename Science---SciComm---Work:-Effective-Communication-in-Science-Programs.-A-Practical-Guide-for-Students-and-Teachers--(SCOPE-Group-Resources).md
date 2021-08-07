@@ -36,7 +36,7 @@ Some examples of the use of props, demonstrations or models to communicate scien
 
 _e.g. the use of costume and water glass as a prop at the start of the video_
 
-**Breaking the Wall of the ‚Climate Change is not real‘ Bubble - Stephanie Okeyo, Falling Walls Engage, 2019**
+**Breaking the Wall of the 'Climate Change is not real‘ Bubble - Stephanie Okeyo, Falling Walls Engage, 2019**
 
 [Video](https://www.youtube.com/watch?v=9ShTwYVLVqs&ab_channel=FallingWallsFoundation)
 
