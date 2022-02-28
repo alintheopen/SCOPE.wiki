@@ -17,21 +17,17 @@
 [Research Study: Perception, Comprehension and Implementation: Confidence in Communicating STEM Among Early Childhood Educators](https://github.com/alintheopen/SCOPE/wiki/Research-Study:-Perception,-Comprehension-and-Implementation:-Confidence-in-Communicating-STEM-Among-Early-Childhood-Educators)
 
 
-
-
-
-
 # Events/Community Involvement
 [Upcoming Events](https://github.com/alintheopen/SCOPE/wiki/Upcoming-Events)
 
 [Past Events](https://github.com/alintheopen/SCOPE/wiki/Past-Events)
 
-# Presentations and the like
-[Presentations and the like](https://github.com/alintheopen/SCOPE/wiki/Conference-presentations-and-the-like)
 
-# Publications
+
+
+# Publications and Presentations
 [List of Our Publications](https://github.com/alintheopen/SCOPE/wiki/List-of-Our-Publications)
-
+[Conference presentations and the like](https://github.com/alintheopen/SCOPE/wiki/Conference-presentations-and-the-like)
 
 # Resources
 [Science SciComm Work: Effective Communication in Science Programs. A Practical Guide for Students and Teachers](https://github.com/alintheopen/SCOPE/wiki/Science---SciComm---Work:-Effective-Communication-in-Science-Programs.-A-Practical-Guide-for-Students-and-Teachers--(SCOPE-Group-Resources))
