@@ -1,0 +1,32 @@
+Scroll through to see work the SCOPE Group has presented a conference and seminars etc.
+
+# 2022
+
+**RACI Congress**
+
+[Making Molecules That Matter: Fighting Mycetoma in The Undergraduate Laboratory](https://github.com/alintheopen/SCOPE/files/8149680/Scroggie_Abstract_RACI2022.pdf) - Kymberley R. Scroggie, Shane Wilkinson, Ma Jingyi, Julius Adamson, Hung Phat Duong, Genevieve Firmer, Sebastian Leach, Matthew H. Todd, Wendy van de Sande and Alice Motion (submitted, talk)
+
+
+# 2021
+**EMCR Symposium at Westmead Research Hub**
+
+[Making Molecules That Matter: Open Source Drug Discovery in Undergraduate Laboratories](https://github.com/alintheopen/SCOPE/files/8149656/Scroggie_EMCR_Symposium_Westmead.pdf) - Kymberley R. Scroggie (Talk)
+
+**CitSci Virtual**
+
+[Breaking Traditional Scientific Boundaries with Open Citizen Science](https://github.com/alintheopen/SCOPE/files/8149668/Final_Article.pdf) - Kymberley R. Scroggie, Yaela N. Golumbic and Alice Motion (Article/Poster)
+
+
+**CitSciOz**
+
+[Citizen Science in the Classroom: Obstacles and Opportunities](https://github.com/alintheopen/SCOPE/files/8149660/Scroggie_Workshop_Abstract.pdf) - Kymberley R. Scroggie, Yaela N. Golumbic, Genevieve Firmer and Alice Motion (Workshop)
+
+
+**ACSME**
+
+# 2020
+
+**ACSME**
+
+[Sharing Science Through Free and Open Electronic Laboratory Notebooks - A GitHub Case Study](https://github.com/alintheopen/SCOPE/files/8149673/ACSME_Poster_Scroggie_and_Motion.pdf) - Kymberley R. Scroggie and Alice Motion (Poster)
+
