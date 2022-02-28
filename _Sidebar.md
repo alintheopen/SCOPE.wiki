@@ -26,6 +26,9 @@
 
 [Past Events](https://github.com/alintheopen/SCOPE/wiki/Past-Events)
 
+# Presentations and the like
+[Presentations and the like](https://github.com/alintheopen/SCOPE/wiki/Conference-presentations-and-the-like)
+
 # Publications
 [List of Our Publications](https://github.com/alintheopen/SCOPE/wiki/List-of-Our-Publications)
 
