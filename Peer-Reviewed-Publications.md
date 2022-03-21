@@ -1,3 +1,5 @@
+### SCOPE GROUP
+
 McRae, O., Downing, E., Pullen, R., O'Reilly, C., Motion, A. “Easy to join in your pyjamas”: Benefits and Barriers of Online Science Engagement at Australia’s 2020 National Science Week. Accepted for publication in the Journal of Science Communication, 2022.
 
 
