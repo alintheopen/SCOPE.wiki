@@ -23,10 +23,13 @@ Scroll through to see work the SCOPE Group has presented conferences and seminar
 
 
 **ACSME**
+National Science Week - Benefits and Barriers (need to link presentation from YouTube.) Olivia McRae
 
 # 2020
 
 **ACSME**
 
 [Sharing Science Through Free and Open Electronic Laboratory Notebooks - A GitHub Case Study](https://github.com/alintheopen/SCOPE/files/8149673/ACSME_Poster_Scroggie_and_Motion.pdf) - Kymberley R. Scroggie and Alice Motion (Poster)
+
+[Building inclusivity in science communication through multiple historical perspectives](https://www.youtube.com/watch?v=4oBb_KMmAyg) - Olivia F. McRae, Alice Motion, Reyne Pullen (Oral Presentation) 
 
