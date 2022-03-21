@@ -29,3 +29,8 @@ Sebastian completed his Honour's project (Hons. class I) in 2020 with Alice. His
 ### Hung Duong
 
 Hung is a PhD student in organic chemistry and chemistry education research. His organic chemistry research focuses on open source drug discovery of the neglected tropical disease Mycetoma where he spends time in the lab synthesising novel molecules for biological evaluation. As part of the Open Source Mycetoma group, he also gets to openly collaborate with other researchers around the globe. He is particularly interested in ways to communicate his drug discovery research to raise awareness and garner public support for neglected tropical diseases like Mycetoma. His chemistry education research as part of Breaking Good project looks at effective student engagement through outreach Chemistry activities, via in-person and online delivery modes.
+
+
+### Klementine Burrell-Sander 
+
+Klementine completed her Honours (Class I) in the SCOPE and Rutledge groups in 2021 and is now pursuing a part-time PhD across both groups. Her project has two main components, with the first being the synthesis of novel anti-tubercular agents as part of the [Open Source TB](https://github.com/OpenSourceTB) project, and the second being social network analysis of the broader open source drug discovery community, which includes [Open Source Antibiotics](https://github.com/opensourceantibiotics), [Open Source Malaria](https://github.com/opensourcemalaria) and [Open Source Mycetoma](https://github.com/opensourcemycetoma). 
