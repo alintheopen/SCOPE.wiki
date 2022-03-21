@@ -24,3 +24,8 @@ Before joining the SCOPE team, Genevieve worked as a science teacher (specialisi
 ### Sebastian Leach
 
 Sebastian completed his Honour's project (Hons. class I) in 2020 with Alice. His project [(linked here)](https://github.com/alintheopen/SCOPE/wiki/Research-Study:-What-are-teachers-missing%3F-Assessing-availability-and-quality-of-educational-resources-within-high-school-science-classrooms-in-Australia-to-develop-teaching-tools) involved two parts. For the first part, he surveyed high school science teachers on their available classroom resources, and the strategies they employed and analysed these findings under the lens of equity. For the second part, he reviewed specific methods for chemistry education at a distance. Currently, he is pursuing his Masters of Teaching (Secondary) and is set to graduate as a fully fledged biology and chemistry teacher by 2022. 
+
+
+### Hung Duong
+
+Hung is a PhD student in organic chemistry and chemistry education research. His organic chemsitry research focuses on open source drug discovery of the neglected tropical disease Mycetoma where he spends time in the lab synthesising novel molecules for biological evaluation. As part of the Open Source Mycetoma group, he also gets to openly collaborate with other researchers around the globe. He is particularly interested in ways to communicate his drug discovery research to raise awareness and garner public support for neglected tropical diseases like Mycetoma. His chemistry education research as part of Breaking Good project looks at effective student engagement through outreach Chemistry activities, via in-person and online delivery modes.
