@@ -16,6 +16,7 @@
 
 [Research Study: Perception, Comprehension and Implementation: Confidence in Communicating STEM Among Early Childhood Educators](https://github.com/alintheopen/SCOPE/wiki/Research-Study:-Perception,-Comprehension-and-Implementation:-Confidence-in-Communicating-STEM-Among-Early-Childhood-Educators)
 
+[(Hung 1)](https://github.com/alintheopen/SCOPE/issues/12)
 
 # Events/Community Involvement
 [Upcoming Events](https://github.com/alintheopen/SCOPE/wiki/Upcoming-Events)
