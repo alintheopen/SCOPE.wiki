@@ -1,6 +1,6 @@
 ### SCOPE GROUP + COLLABORATIONS
 
-**“Easy to join in your pyjamas”: Benefits and Barriers of Online Science Engagement at Australia’s 2020 National Science Week**, McRae, O., Downing, E., Pullen, R., O'Reilly, C., Motion, A. _Accepted for publication in the Journal of Science Communication 2022_
+_“Easy to join in your pyjamas”: Benefits and Barriers of Online Science Engagement at Australia’s 2020 National Science Week_, McRae, O., Downing, E., Pullen, R., O'Reilly, C., Motion, A. _Accepted for publication in the Journal of Science Communication 2022_
 
 _Expanding the Scope of Citizen Science: Learning and Engagement of Undergraduate Students in a Citizen Science Chemistry Lab_, Golumbic, Y.N. and Motion, A, Citizen Science: Theory and Practice, 6(1), 31, 2021. DOI: [http://doi.org/10.5334/cstp.431](https://theoryandpractice.citizenscienceassociation.org/articles/10.5334/cstp.431/)
 
