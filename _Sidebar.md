@@ -18,7 +18,7 @@
 
 [(Hung 1)](https://github.com/alintheopen/SCOPE/issues/12)
 
-# Events/Community Involvement
+# Outreach and Events
 [Upcoming Events](https://github.com/alintheopen/SCOPE/wiki/Upcoming-Events)
 
 [Past Events](https://github.com/alintheopen/SCOPE/wiki/Past-Events)
