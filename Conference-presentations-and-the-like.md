@@ -23,7 +23,12 @@ Scroll through to see work the SCOPE Group has presented conferences and seminar
 
 
 **ACSME**
+
 National Science Week - Benefits and Barriers (need to link presentation from YouTube.) Olivia McRae
+
+**SCANZ**
+
+Science Improv - Olivia McRae
 
 # 2020
 
