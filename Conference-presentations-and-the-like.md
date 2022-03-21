@@ -34,8 +34,8 @@ Science Improv - Olivia McRae
 
 **ACSME**
 
-[Sharing Science Through Free and Open Electronic Laboratory Notebooks - A GitHub Case Study](https://github.com/alintheopen/SCOPE/files/8149673/ACSME_Poster_Scroggie_and_Motion.pdf) - Kymberley R. Scroggie and Alice Motion (Poster)
+[Sharing Science Through Free and Open Electronic Laboratory Notebooks - A GitHub Case Study](https://github.com/alintheopen/SCOPE/files/8149673/ACSME_Poster_Scroggie_and_Motion.pdf) - **<u>Kymberley R. Scroggie</u>** and Alice Motion (Poster)
 
 [Building inclusivity in science communication through multiple historical perspectives](https://www.youtube.com/watch?v=4oBb_KMmAyg) - Olivia F. McRae, Alice Motion, Reyne Pullen (Oral Presentation) 
 
-[Learning Organic Chemistry Remotely: Methods to Reduce the Distance Between Experts and Students](https://openjournals.library.sydney.edu.au/index.php/IISME/author/submission/14571) - 	**Sebastian Leach**, Yaela N. Golumbic, Alice Motion  (Poster)
+[Learning Organic Chemistry Remotely: Methods to Reduce the Distance Between Experts and Students](https://openjournals.library.sydney.edu.au/index.php/IISME/author/submission/14571) - 	**<u>Sebastian Leach</u>**, Yaela N. Golumbic, Alice Motion  (Poster)
