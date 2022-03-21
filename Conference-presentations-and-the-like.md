@@ -24,7 +24,7 @@ Scroll through to see work the SCOPE Group has presented conferences and seminar
 
 **ACSME**
 
-National Science Week - Benefits and Barriers (need to link presentation from YouTube.) Olivia McRae
+[Benefits and Barriers of Online Science Engagement: Audience and Presenter Experiences of 2020 National Science Week](https://www.youtube.com/watch?v=eBKJz5cIY5E) - Olivia F. McRae, Ellie Downing, Chiara O'Reilly, Reyne Pullen, Alice Motion
 
 **SCANZ**
 
