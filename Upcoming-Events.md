@@ -1,6 +1,6 @@
 # Live from the Lab 
 
-[Live from the Lab (LFTL)](https://www.sydney.edu.au/science/news-and-events/events/live-from-the-lab.html) is a celebration of Australian music, science, arts and culture. Over the last two years we’ve united Australian musicians with scientists from the University of Sydney through a guided conversation series and commissioned the artists to compose new tracks in response to ground-breaking Australian science. During National Science Week (2020 & 2021) these tracks were revealed on FBi Radio.
+"[Live from the Lab (LFTL)](https://www.sydney.edu.au/science/news-and-events/events/live-from-the-lab.html) is a celebration of Australian music, science, arts and culture. Over the last two years we’ve united Australian musicians with scientists from the University of Sydney through a guided conversation series and commissioned the artists to compose new tracks in response to ground-breaking Australian science. During National Science Week (2020 & 2021) these tracks were revealed on FBi Radio." (from https://www.sydney.edu.au/science/news-and-events/events/live-from-the-lab.html)
 
 These tracks will be played live for the first time at a free gig held at Manning Bar on March 30. The lineup includes:
 
