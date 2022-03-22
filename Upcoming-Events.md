@@ -14,6 +14,6 @@ Megafauna (2021)
 
 romæo (2021)
 
-Register for your free tickets [here!](https://events.humanitix.com/manning-livefromthelab?_ga=2.256486344.2107624643.1646794334-1955350776.1645586167)
+**Register for your free tickets [here!](https://events.humanitix.com/manning-livefromthelab?_ga=2.256486344.2107624643.1646794334-1955350776.1645586167)**
 
 *The project was supported by the Australian Government National Science Week Grant and was a collaboration between the University of Sydney and FBi Radio.*
