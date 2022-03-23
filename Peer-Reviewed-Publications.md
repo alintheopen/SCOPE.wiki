@@ -2,6 +2,8 @@
 
 _“Easy to join in your pyjamas”: Benefits and Barriers of Online Science Engagement at Australia’s 2020 National Science Week_, McRae, O., Downing, E., Pullen, R., O'Reilly, C., Motion, A. _Accepted for publication in the Journal of Science Communication 2022_
 
+_Digital tools for equitable in-person and remote chemistry learning._ Pullen, R., Motion, A., Schmid, S., George-Williams, S., Wilkinson, S. & Leach, S. _Accepted for publication (2021)_ in S. Szteinberg, D. Yehudit & C. Ngai (Eds.), Digital Learning and Teaching in Chemistry. Royal Society of Chemistry
+
 _Expanding the Scope of Citizen Science: Learning and Engagement of Undergraduate Students in a Citizen Science Chemistry Lab_, Golumbic, Y. N. and Motion, A, Citizen Science: Theory and Practice, 6(1), 31, 2021. DOI: [http://doi.org/10.5334/cstp.431](https://theoryandpractice.citizenscienceassociation.org/articles/10.5334/cstp.431/)
 
 _Citizen science and cities: an overview of projects focused on urban Australia_, 
