@@ -27,7 +27,7 @@
 
 
 # Publications and Presentations
-[Peer Reviewed Journal Publications](https://github.com/alintheopen/SCOPE/wiki/List-of-Our-Publications)
+[Peer Reviewed Publications](https://github.com/alintheopen/SCOPE/wiki/Peer-Reviewed-Publications)
 
 [Conference presentations and the like](https://github.com/alintheopen/SCOPE/wiki/Conference-presentations-and-the-like)
 
