@@ -39,3 +39,7 @@ Science Improv - Olivia McRae
 [Building inclusivity in science communication through multiple historical perspectives](https://www.youtube.com/watch?v=4oBb_KMmAyg) - **<u>Olivia F. McRae</u>**, Alice Motion, Reyne Pullen (Oral Presentation) 
 
 [Learning Organic Chemistry Remotely: Methods to Reduce the Distance Between Experts and Students](https://openjournals.library.sydney.edu.au/index.php/IISME/author/submission/14571) - 	**<u>Sebastian Leach</u>**, Yaela N. Golumbic, Alice Motion  (Poster)
+
+[Teaching chemistry undergraduates to share their science with the public](https://openjournals.library.sydney.edu.au/index.php/IISME/article/view/14577) - **<u>Hung Phat Duong</u>**, Peter J. Rutledge, Alice Motion (Poster)
+
+[Learning about the complexity of science through citizen science](https://openjournals.library.sydney.edu.au/index.php/IISME/article/view/14580) - **<u>Yaela N. Golumbic</u>**, Kymberley Scroggie, Hung Phat Duong, Peter J. Rutledge, Alice Motion (Poster)
