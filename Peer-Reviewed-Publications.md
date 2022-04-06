@@ -37,3 +37,15 @@ Katselas, A., Motion, A., O’Reilly, C., & Neto, C. **Chemical curiosity on cam
 *prior to 2019 Alice published as Alice E. Williamson
 
 Williamson, A.E., Ylioya, P. M., Robertson, M. N., et al., **Open Source Drug Discovery: Highly Potent Antimalarial Compounds Derived from the Tres Cantos Arylpyrroles**, _ACS Cent. Sci.,_ 2016, 2, 687–701, DOI: [10.1021/acscentsci.6b00086](https://pubs.acs.org/doi/10.1021/acscentsci.6b00086)
+
+Smith, C.C., Todd, M. H., Patiny, L., Swain, C., Southan, C., Williamson, A. E. & Clark, A. M. **SCINDR - The SCience INtroDuction Robot that will Connect Open Scientists**,  _Research Ideas and Outcomes_. 2016, DOI: [10.3897/rio.2.e9995] (https://riojournal.com/article/9995/)
+
+Williamson, A. E., Ngouansavanh, T., Pace, R. D. M., Allen, A. E.,  Cuthbertson, J. D. & Gaunt, M. J. Rapid generation of complex molecular architectures using a Catalytic Enantioselective Dearomatization strategy, Synlett, 2015, 27, 116–120, DOI:10.1055/s-0035-1560514
+ 
+Badiola, K., Todd, M. H., Williamson, A. E., et al, Experiences with LabTrove, a researcher-centric ELN, Chem. Sci. 2014, 6, 1614–1629, DOI: 10.1039/C4SC02128B
+
+Robertson, M.,  Ylioja, P., Woelfle, M., et al, Open Source Drug Discovery – A Limited Tutorial, Parasitology 2014, 141, 148–157, DOI: 10.1017/S0031182013001121
+
+Bigot, A., Williamson, A. E., Gaunt, M. J. Enantioselective α-arylation of N-acyloxazolidinones with copper(ll)-bisoxazoline catalysts and diaryliodonium salts, J. Am. Chem. Soc. 2011, 133, 13778–13781, DOI: 10.1021/ja206047h
+
+Bigot, A., Williamson, A. E., Gaunt, M. J. Copper-Catalyzed Asymmetric α-Arylation of N-Acyloxazolidinones, Synfacts 2011, 1314-1314, DOI: 10.1055/s-0031-1289322
