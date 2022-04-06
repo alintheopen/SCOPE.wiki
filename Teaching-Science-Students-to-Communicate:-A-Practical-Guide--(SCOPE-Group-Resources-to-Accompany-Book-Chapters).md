@@ -23,7 +23,7 @@ All resources created to support each our chapters can be found below and freely
 
 [Worksheet 3: Finding your authentic voice](https://docs.google.com/document/d/15NoNzUIn8G4kXeZ2edAZ9UdW9dB2LrjJubsW3GjIHow/edit)
 
-## Put the slides to one side – replacing static slide with a prop
+## Put the slides to one side – replacing static slides with a prop
 **Alice Motion**, Tom Gordon and Siegbert Schmid
 
 [Instructor Notes: Put the slides to one side](https://docs.google.com/document/d/1US8iAQIvNx_GMksREv93vaEe4WYYeowTK14KDMyhlqE/edit)
