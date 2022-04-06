@@ -33,7 +33,7 @@ O’Reilly, C., Motion, A., & Neto, C. **Looking Thru the Nano Lens: Art, Scienc
 
 Katselas, A., Motion, A., O’Reilly, C., & Neto, C. **Chemical curiosity on campus: an Undergraduate Project on the Structure and Wettability of Natural Surfaces**,  _J Chem Ed_. 96, 9, 2019. DOI: [https://pubs.acs.org/doi/10.1021/acs.jchemed.9b00324](https://pubs.acs.org/doi/10.1021/acs.jchemed.9b00324)
 
-### ALICE MOTION
+### Before SCOPE Group
 *prior to 2019 Alice published as Alice E. Williamson
 
-_Open Source Drug Discovery: Highly Potent Antimalarial Compounds Derived from the Tres Cantos Arylpyrroles_, Williamson, A.E., Ylioya, P. M., Robertson, M. N., et al., ACS Cent. Sci., 2016, 2, 687–701, DOI: [10.1021/acscentsci.6b00086](https://pubs.acs.org/doi/10.1021/acscentsci.6b00086)
+Williamson, A.E., Ylioya, P. M., Robertson, M. N., et al., **Open Source Drug Discovery: Highly Potent Antimalarial Compounds Derived from the Tres Cantos Arylpyrroles**, _ACS Cent. Sci.,_ 2016, 2, 687–701, DOI: [10.1021/acscentsci.6b00086](https://pubs.acs.org/doi/10.1021/acscentsci.6b00086)
