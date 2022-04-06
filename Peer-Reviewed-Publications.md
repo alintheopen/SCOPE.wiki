@@ -38,14 +38,14 @@ Katselas, A., Motion, A., O’Reilly, C., & Neto, C. **Chemical curiosity on cam
 
 Williamson, A.E., Ylioya, P. M., Robertson, M. N., et al., **Open Source Drug Discovery: Highly Potent Antimalarial Compounds Derived from the Tres Cantos Arylpyrroles**, _ACS Cent. Sci.,_ 2016, 2, 687–701, DOI: [10.1021/acscentsci.6b00086](https://pubs.acs.org/doi/10.1021/acscentsci.6b00086)
 
-Smith, C.C., Todd, M. H., Patiny, L., Swain, C., Southan, C., Williamson, A. E. & Clark, A. M. **SCINDR - The SCience INtroDuction Robot that will Connect Open Scientists**,  _Research Ideas and Outcomes_. 2016, DOI: [10.3897/rio.2.e9995] (https://riojournal.com/article/9995/)
+Smith, C.C., Todd, M. H., Patiny, L., Swain, C., Southan, C., Williamson, A. E. & Clark, A. M. **SCINDR - The SCience INtroDuction Robot that will Connect Open Scientists**,  _Research Ideas and Outcomes_. 2016, DOI: [10.3897/rio.2.e9995](https://riojournal.com/article/9995/)
 
-Williamson, A. E., Ngouansavanh, T., Pace, R. D. M., Allen, A. E.,  Cuthbertson, J. D. & Gaunt, M. J. Rapid generation of complex molecular architectures using a Catalytic Enantioselective Dearomatization strategy, Synlett, 2015, 27, 116–120, DOI:10.1055/s-0035-1560514
+Williamson, A. E., Ngouansavanh, T., Pace, R. D. M., Allen, A. E.,  Cuthbertson, J. D. & Gaunt, M. J. **Rapid generation of complex molecular architectures using a Catalytic Enantioselective Dearomatization strategy**, _Synlett_, 2015, 27, 116–120, DOI: [10.1055/s-0035-1560514](https://www.thieme-connect.com/products/ejournals/abstract/10.1055/s-0035-1560514)
  
-Badiola, K., Todd, M. H., Williamson, A. E., et al, Experiences with LabTrove, a researcher-centric ELN, Chem. Sci. 2014, 6, 1614–1629, DOI: 10.1039/C4SC02128B
+Badiola, K., Todd, M. H., Williamson, A. E., et al, **Experiences with LabTrove, a researcher-centric ELN**, _Chem. Sci_. 2014, 6, 1614–1629, DOI: [10.1039/C4SC02128B](https://pubs.rsc.org/en/content/articlelanding/2015/sc/c4sc02128b)
 
-Robertson, M.,  Ylioja, P., Woelfle, M., et al, Open Source Drug Discovery – A Limited Tutorial, Parasitology 2014, 141, 148–157, DOI: 10.1017/S0031182013001121
+Robertson, M.,  Ylioja, P., Woelfle, M., et al, **Open Source Drug Discovery – A Limited Tutorial**, _Parasitology_ 2014, 141, 148–157, DOI: [10.1017/S0031182013001121](https://www.cambridge.org/core/journals/parasitology/article/open-source-drug-discovery-a-limited-tutorial/A3CA6CA689841F99F6559C726A66E9CE)
 
-Bigot, A., Williamson, A. E., Gaunt, M. J. Enantioselective α-arylation of N-acyloxazolidinones with copper(ll)-bisoxazoline catalysts and diaryliodonium salts, J. Am. Chem. Soc. 2011, 133, 13778–13781, DOI: 10.1021/ja206047h
+Bigot, A., Williamson, A. E., Gaunt, M. J. **Enantioselective α-arylation of N-acyloxazolidinones with copper(ll)-bisoxazoline catalysts and diaryliodonium salts**, _J. Am. Chem. Soc_. 2011, 133, 13778–13781, DOI: [10.1021/ja206047h](https://pubs.acs.org/doi/10.1021/ja206047h)
 
-Bigot, A., Williamson, A. E., Gaunt, M. J. Copper-Catalyzed Asymmetric α-Arylation of N-Acyloxazolidinones, Synfacts 2011, 1314-1314, DOI: 10.1055/s-0031-1289322
+Bigot, A., Williamson, A. E., Gaunt, M. J. **Copper-Catalyzed Asymmetric α-Arylation of N-Acyloxazolidinones**, _Synfacts_ 2011, 1314-1314, DOI: [10.1055/s-0031-1289322](https://www.thieme-connect.com/products/ejournals/abstract/10.1055/s-0031-1289322)
