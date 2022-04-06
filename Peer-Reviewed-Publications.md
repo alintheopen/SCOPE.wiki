@@ -1,13 +1,23 @@
 ### SCOPE GROUP + COLLABORATIONS
 
-_“Easy to join in your pyjamas”: Benefits and Barriers of Online Science Engagement at Australia’s 2020 National Science Week_, McRae, O., Downing, E., Pullen, R., O'Reilly, C., Motion, A. _Accepted for publication in the Journal of Science Communication 2022_
+Motion, A. & Wallace, L. (Accepted 2022, publication due late 2022). **Science OUTreach: a queer approach to science communication practice**. In Roberson, T., & Orthia, L (Eds), _Queering Science Communication_ (pp. xx-xx). Bristol University Press.
 
-_Digital tools for equitable in-person and remote chemistry learning._ Pullen, R., Motion, A., Schmid, S., George-Williams, S., Wilkinson, S. & Leach, S. _Accepted for publication (2021)_ in S. Szteinberg, D. Yehudit & C. Ngai (Eds.), Digital Learning and Teaching in Chemistry. Royal Society of Chemistry
+Motion, A. & Sauquet, H. (Accepted 2022, publication due late 2022). **500 Queer Scientists at the Sydney Gay and Lesbian Mardi Gras**. In Roberson, T., & Orthia, L (Eds), _Queering Science Communication_ (pp. xx-xx). Bristol University Press.
 
-_Expanding the Scope of Citizen Science: Learning and Engagement of Undergraduate Students in a Citizen Science Chemistry Lab_, Golumbic, Y. N. and Motion, A, Citizen Science: Theory and Practice, 6(1), 31, 2021. DOI: [http://doi.org/10.5334/cstp.431](https://theoryandpractice.citizenscienceassociation.org/articles/10.5334/cstp.431/)
+Motion, A., Golumbic, Y., Pullen, R., & Rutledge, P. (Accepted 2021 publication due 2022). **One-line stories as connections between slides**. In Rowland, S., & Kuchel, L. (Eds), _Teaching Science Students to Communicate: A Practical Guide_ (pp. xx-xx). Springer.
 
-_Citizen science and cities: an overview of projects focused on urban Australia_, 
-Roger, E. & Motion, A, Urban Ecosyst, 2021. DOI: [https://doi.org/10.1007/s11252-021-01187-3](https://doi.org/10.1007/s11252-021-01187-3)
+Motion, A., & Downing, E. (Accepted 2021 publication due 2022). **Finding your authentic voice**. In Rowland, S., & Kuchel, L. (Eds), _Teaching Science Students to Communicate: A Practical Guide_ (pp. xx-xx). Springer.
+
+Motion, A., Gordon, T., & Schmid, S. (Accepted 2021 publication due 2022). **Put the slides to one side - replacing static slides with a prop**. In Rowland, S., & Kuchel, L. (Eds), _Teaching Science Students to Communicate: A Practical Guide_ (pp. xx-xx). Springer.
+
+McRae, O., Downing, E., Pullen, R., O'Reilly, C., & Motion, A. **“Easy to join in your pyjamas”: Benefits and Barriers of Online Science Engagement at Australia’s 2020 National Science Wee**k, _Accepted for publication in the Journal of Science Communication 2022_
+
+Pullen, R., Motion, A., Schmid, S., George-Williams, S., Wilkinson, S. & Leach, S. Accepted for publication (2021). **Digital tools for equitable in-person and remote chemistry learning**. In S. Szteinberg, D. Yehudit & C. Ngai (Eds.), _Digital Learning and Teaching in Chemistry._ Royal Society of Chemistry
+
+Golumbic, Y. N. & Motion, A. **Expanding the Scope of Citizen Science: Learning and Engagement of Undergraduate Students in a Citizen Science Chemistry Lab**,  _Citizen Science: Theory and Practice_, 6(1), 31, 2021. DOI: [http://doi.org/10.5334/cstp.431](https://theoryandpractice.citizenscienceassociation.org/articles/10.5334/cstp.431/)
+
+Roger, E. & Motion, A, **Citizen science and cities: an overview of projects focused on urban Australia**, 
+_Urban Ecosyst_, 2021. DOI: [https://doi.org/10.1007/s11252-021-01187-3](https://doi.org/10.1007/s11252-021-01187-3)
 
 _Contours of citizen science: a vignette study_, Haklay, M., Fraisl, D., Tzovaras, B. G. et al. R. Soc. Open. Sci. 8, 1-24, 2021, DOI: [http://doi.org/10.1098/rsos.202108.](http://doi.org/10.1098/rsos.202108.)
 
