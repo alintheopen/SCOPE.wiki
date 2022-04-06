@@ -1,6 +1,6 @@
-_**Members (and honorary members) of the SCOPE Group have contributed three chapters to a new science communication book set for publication in late 2021. **_
+_**Members (and honorary members) of the SCOPE Group have contributed three chapters to a new science communication book set for publication in 2022.**_
 
-_Science + SciComm + Work: Effective Communication in Science Programs. A Practical Guide for Students and Teachers_ is edited by Professor Susan Rowland and Associate Professor Louise Kuchel from The University of Queensland.
+_Teaching Science Students to Communicate: A Practical Guides_ is edited by Professor Susan Rowland and Associate Professor Louise Kuchel from The University of Queensland.
 
 A brief paragraph from the Prof Rowland and A/Prof Kuchel's Website is found below, and you can read more about the book [here](https://www.susan-rowland.net/science-scicomm-work):
 
