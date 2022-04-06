@@ -7,7 +7,7 @@ _Digital tools for equitable in-person and remote chemistry learning._ Pullen, R
 _Expanding the Scope of Citizen Science: Learning and Engagement of Undergraduate Students in a Citizen Science Chemistry Lab_, Golumbic, Y. N. and Motion, A, Citizen Science: Theory and Practice, 6(1), 31, 2021. DOI: [http://doi.org/10.5334/cstp.431](https://theoryandpractice.citizenscienceassociation.org/articles/10.5334/cstp.431/)
 
 _Citizen science and cities: an overview of projects focused on urban Australia_, 
-Roger, E. & Motion, A, Urban Ecosyst, 2021. DOI:[https://doi.org/10.1007/s11252-021-01187-3](https://doi.org/10.1007/s11252-021-01187-3)
+Roger, E. & Motion, A, Urban Ecosyst, 2021. DOI: [https://doi.org/10.1007/s11252-021-01187-3](https://doi.org/10.1007/s11252-021-01187-3)
 
 _Contours of citizen science: a vignette study_, Haklay, M., Fraisl, D., Tzovaras, B. G. et al. R. Soc. Open. Sci. 8, 1-24, 2021, DOI: [http://doi.org/10.1098/rsos.202108.](http://doi.org/10.1098/rsos.202108.)
 
