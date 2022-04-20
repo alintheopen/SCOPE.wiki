@@ -19,7 +19,7 @@ Golumbic, Y. N. & Motion, A. **Expanding the Scope of Citizen Science: Learning 
 Roger, E. & Motion, A, **Citizen science and cities: an overview of projects focused on urban Australia**, 
 _Urban Ecosyst_, 2021. DOI: [https://doi.org/10.1007/s11252-021-01187-3](https://doi.org/10.1007/s11252-021-01187-3)
 
-Haklay, M., Fraisl, D., Tzovaras, B. G. et al. **Contours of citizen science: a vignette study**, _R. Soc. Open. Sci._ 8, 1-24, 2021, DOI: [http://doi.org/10.1098/rsos.202108.](http://doi.org/10.1098/rsos.202108.)
+Haklay, M., Fraisl, D., Tzovaras, B. G. et al. **Contours of citizen science: a vignette study**, _R. Soc. Open. Sci._ 8, 1-24, 2021, DOI: [http://doi.org/10.1098/rsos.202108](http://doi.org/10.1098/rsos.202108)
 
 Cross, R., Quinnell, R., Bell, T., Rhodes, P., Dancso, Z., Hubble, H., Wardle, G., Lewis, M., Motion, A., Murphy, D., & Gongora, J. **‘You’ll Never Get Cultural Competence in Science’: An Australian Perspective on Integrating Cultural Competence into Science Teaching Via Cultural Accountability**, _International Journal of Science and Mathematics Education_ 29, 3, 62-74, 2021. DOI: [http://dx.doi.org/10.30722/IJISME.29.03.005](http://dx.doi.org/10.30722/IJISME.29.03.005)
 
