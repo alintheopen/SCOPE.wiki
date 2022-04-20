@@ -10,7 +10,7 @@ Motion, A., & Downing, E. (Accepted 2021 publication due 2022). **Finding your a
 
 Motion, A., Gordon, T., & Schmid, S. (Accepted 2021 publication due 2022). **Put the slides to one side - replacing static slides with a prop**. In Rowland, S., & Kuchel, L. (Eds), _Teaching Science Students to Communicate: A Practical Guide_ (pp. xx-xx). Springer.
 
-McRae, O., Downing, E., Pullen, R., O'Reilly, C., & Motion, A. **“Easy to join in your pyjamas”: Benefits and Barriers of Online Science Engagement at Australia’s 2020 National Science Wee**k, _Accepted for publication in the Journal of Science Communication 2022_
+McRae, O., Downing, E., Pullen, R., O'Reilly, C., & Motion, A. **“Easy to join in your pyjamas”: Benefits and Barriers of Online Science Engagement at Australia’s 2020 National Science Week**, _Accepted for publication in the Journal of Science Communication 2022_
 
 Pullen, R., Motion, A., Schmid, S., George-Williams, S., Wilkinson, S. & Leach, S. Accepted for publication (2021). **Digital tools for equitable in-person and remote chemistry learning**. In S. Szteinberg, D. Yehudit & C. Ngai (Eds.), _Digital Learning and Teaching in Chemistry._ Royal Society of Chemistry
 
