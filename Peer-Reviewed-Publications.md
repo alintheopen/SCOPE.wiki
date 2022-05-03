@@ -46,6 +46,10 @@ Badiola, K., Todd, M. H., Williamson, A. E., et al, **Experiences with LabTrove,
 
 Robertson, M.,  Ylioja, P., Woelfle, M., et al, **Open Source Drug Discovery – A Limited Tutorial**, _Parasitology_ 2014, 141, 148–157, DOI: [10.1017/S0031182013001121](https://www.cambridge.org/core/journals/parasitology/article/open-source-drug-discovery-a-limited-tutorial/A3CA6CA689841F99F6559C726A66E9CE)
 
+Motion, A. & Wallace, L. (Accepted 2022, publication due late 2022). **Science OUTreach: a queer approach to science communication practice**. In Roberson, T., & Orthia, L (Eds), _Queering Science Communication_ (pp. xx-xx). Bristol University Press.
+
+Williamson, A. E. & Gaunt, M. J. (2012). **Oxidative Dearomatisation and Organocatalytic Desymmetrisation** In Christmann, M. & Bräse, S. (Eds), _Asymmetric Synthesis II: More Methods and Applications_ (pp. 383-390). Wiley-VCH.
+
 Bigot, A., Williamson, A. E., Gaunt, M. J. **Enantioselective α-arylation of N-acyloxazolidinones with copper(ll)-bisoxazoline catalysts and diaryliodonium salts**, _J. Am. Chem. Soc_. 2011, 133, 13778–13781, DOI: [10.1021/ja206047h](https://pubs.acs.org/doi/10.1021/ja206047h)
 
 Bigot, A., Williamson, A. E., Gaunt, M. J. **Copper-Catalyzed Asymmetric α-Arylation of N-Acyloxazolidinones**, _Synfacts_ 2011, 1314-1314, DOI: [10.1055/s-0031-1289322](https://www.thieme-connect.com/products/ejournals/abstract/10.1055/s-0031-1289322)
