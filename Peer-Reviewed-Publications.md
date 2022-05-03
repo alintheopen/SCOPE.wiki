@@ -37,14 +37,16 @@ O’Reilly, C., Motion, A., & Neto, C. **Looking Thru the Nano Lens: Art, Scienc
 
 Katselas, A., Motion, A., O’Reilly, C., & Neto, C. **Chemical curiosity on campus: an Undergraduate Project on the Structure and Wettability of Natural Surfaces**,  _J Chem Ed_. 96, 9, 2019. DOI: [https://pubs.acs.org/doi/10.1021/acs.jchemed.9b00324](https://pubs.acs.org/doi/10.1021/acs.jchemed.9b00324)
 
-**Other Research Outcomes**
+**Other Research Outcomes (1)**
+
+Haklay, M., Motion, A., Balázs, B., et al. **ECSA's Characteristics of Citizen Science**, DOI: [https://doi.org/10.5281/zenodo.3758668](https://doi.org/10.5281/zenodo.3758668)
 
 # Before SCOPE Group
 *prior to 2019 Alice published as Alice E. Williamson
 
 ## Postdoc with Professor Matthew Todd (5)
 
-**Refereed Journal Articles**
+**Refereed Journal Articles (4)**
 
 Tse, E.G., Aithani, L., Anderson, M., Cardoso-Silva, J., et al., **An Open Drug Discovery Competition: Experimental Validation of Predictive Models in a Series of Novel Antimalarials**, _J. Med. Chem._ 2021, 64, 22, 16450–16463. DOI: [https://doi.org/10.1021/acs.jmedchem.1c00313](https://doi.org/10.1021/acs.jmedchem.1c00313)
 
@@ -54,21 +56,23 @@ Badiola, K., Todd, M. H., Williamson, A. E., et al, **Experiences with LabTrove,
 
 Robertson, M.,  Ylioja, P., Woelfle, M., et al, **Open Source Drug Discovery – A Limited Tutorial**, _Parasitology_ 2014, 141, 148–157, DOI: [10.1017/S0031182013001121](https://www.cambridge.org/core/journals/parasitology/article/open-source-drug-discovery-a-limited-tutorial/A3CA6CA689841F99F6559C726A66E9CE)
 
-**Other Research Outcomes**
+**Other Research Outcomes (1)**
 Smith, C.C., Todd, M. H., Patiny, L., Swain, C., Southan, C., Williamson, A. E. & Clark, A. M. **SCINDR - The SCience INtroDuction Robot that will Connect Open Scientists**,  _Research Ideas and Outcomes_. 2016, DOI: [10.3897/rio.2.e9995](https://riojournal.com/article/9995/)
 
 ## PhD with Prof Matthew Gaunt (4)
 
-**Refereed Journal Articles**
+**Refereed Journal Articles (2)**
 
 Williamson, A. E., Ngouansavanh, T., Pace, R. D. M., Allen, A. E.,  Cuthbertson, J. D. & Gaunt, M. J. **Rapid generation of complex molecular architectures using a Catalytic Enantioselective Dearomatization strategy**, _Synlett_, 2015, 27, 116–120, DOI: [10.1055/s-0035-1560514](https://www.thieme-connect.com/products/ejournals/abstract/10.1055/s-0035-1560514)
 
-Bigot, A., Williamson, A. E., Gaunt, M. J. **Copper-Catalyzed Asymmetric α-Arylation of N-Acyloxazolidinones**, _Synfacts_ 2011, 1314-1314, DOI: [10.1055/s-0031-1289322](https://www.thieme-connect.com/products/ejournals/abstract/10.1055/s-0031-1289322)
-
 Bigot, A., Williamson, A. E., Gaunt, M. J. **Enantioselective α-arylation of N-acyloxazolidinones with copper(ll)-bisoxazoline catalysts and diaryliodonium salts**, _J. Am. Chem. Soc_. 2011, 133, 13778–13781, DOI: [10.1021/ja206047h](https://pubs.acs.org/doi/10.1021/ja206047h)
 
-**Book Chapters**
+**Book Chapters (1)**
 
 Williamson, A. E. & Gaunt, M. J. (2012). **Oxidative Dearomatisation and Organocatalytic Desymmetrisation** In Christmann, M. & Bräse, S. (Eds), _Asymmetric Synthesis II: More Methods and Applications_ (pp. 383-390). Wiley-VCH.
+
+**Other Research Outcomes (1)**
+
+Bigot, A., Williamson, A. E., Gaunt, M. J. **Copper-Catalyzed Asymmetric α-Arylation of N-Acyloxazolidinones**, _Synfacts_ 2011, 1314-1314, DOI: [10.1055/s-0031-1289322](https://www.thieme-connect.com/products/ejournals/abstract/10.1055/s-0031-1289322)
 
 
