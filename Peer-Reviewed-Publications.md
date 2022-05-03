@@ -14,7 +14,7 @@ Motion, A., Gordon, T., & Schmid, S. (Accepted 2021 publication due 2022). **Put
 
 Pullen, R., Motion, A., Schmid, S., George-Williams, S., Wilkinson, S. & Leach, S. Accepted for publication (2021). **Digital tools for equitable in-person and remote chemistry learning**. In S. Szteinberg, D. Yehudit & C. Ngai (Eds.), _Digital Learning and Teaching in Chemistry._ Royal Society of Chemistry
 
-**Refereed Journal Articles**
+**Refereed Journal Articles (10)**
 
 McRae, O., Downing, E., Pullen, R., O'Reilly, C., & Motion, A. **“Easy to join in your pyjamas”: Benefits and Barriers of Online Science Engagement at Australia’s 2020 National Science Week**, _JCOM 21 (03), A01, 2022. DOI: [https://doi.org/10.22323/2.21030201](https://doi.org/10.22323/2.21030201)
 
