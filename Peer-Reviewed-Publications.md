@@ -57,6 +57,7 @@ Badiola, K., Todd, M. H., Williamson, A. E., et al, **Experiences with LabTrove,
 Robertson, M.,  Ylioja, P., Woelfle, M., et al, **Open Source Drug Discovery – A Limited Tutorial**, _Parasitology_ 2014, 141, 148–157, DOI: [10.1017/S0031182013001121](https://www.cambridge.org/core/journals/parasitology/article/open-source-drug-discovery-a-limited-tutorial/A3CA6CA689841F99F6559C726A66E9CE)
 
 **Other Research Outcomes (1)**
+
 Smith, C.C., Todd, M. H., Patiny, L., Swain, C., Southan, C., Williamson, A. E. & Clark, A. M. **SCINDR - The SCience INtroDuction Robot that will Connect Open Scientists**,  _Research Ideas and Outcomes_. 2016, DOI: [10.3897/rio.2.e9995](https://riojournal.com/article/9995/)
 
 ## PhD with Prof Matthew Gaunt (4)
