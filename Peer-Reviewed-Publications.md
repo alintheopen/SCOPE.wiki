@@ -1,4 +1,4 @@
-# SCOPE Group and Collaborations
+# SCOPE Group and Collaborations (16)
 
 Motion, A. & Wallace, L. (Accepted 2022, publication due late 2022). **Science OUTreach: a queer approach to science communication practice**. In Roberson, T., & Orthia, L (Eds), _Queering Science Communication_ (pp. xx-xx). Bristol University Press.
 
