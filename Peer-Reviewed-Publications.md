@@ -46,15 +46,15 @@ Williamson, A. E., Ngouansavanh, T., Pace, R. D. M., Allen, A. E.,  Cuthbertson,
  
 Badiola, K., Todd, M. H., Williamson, A. E., et al, **Experiences with LabTrove, a researcher-centric ELN**, _Chem. Sci_. 2014, 6, 1614–1629, DOI: [10.1039/C4SC02128B](https://pubs.rsc.org/en/content/articlelanding/2015/sc/c4sc02128b)
 
-4. Robertson, M.,  Ylioja, P., Woelfle, M., et al, **Open Source Drug Discovery – A Limited Tutorial**, _Parasitology_ 2014, 141, 148–157, DOI: [10.1017/S0031182013001121](https://www.cambridge.org/core/journals/parasitology/article/open-source-drug-discovery-a-limited-tutorial/A3CA6CA689841F99F6559C726A66E9CE)
+Robertson, M.,  Ylioja, P., Woelfle, M., et al, **Open Source Drug Discovery – A Limited Tutorial**, _Parasitology_ 2014, 141, 148–157, DOI: [10.1017/S0031182013001121](https://www.cambridge.org/core/journals/parasitology/article/open-source-drug-discovery-a-limited-tutorial/A3CA6CA689841F99F6559C726A66E9CE)
 
 
 ## PhD with Prof Matthew Gaunt
 
-3. Williamson, A. E. & Gaunt, M. J. (2012). **Oxidative Dearomatisation and Organocatalytic Desymmetrisation** In Christmann, M. & Bräse, S. (Eds), _Asymmetric Synthesis II: More Methods and Applications_ (pp. 383-390). Wiley-VCH.
+Williamson, A. E. & Gaunt, M. J. (2012). **Oxidative Dearomatisation and Organocatalytic Desymmetrisation** In Christmann, M. & Bräse, S. (Eds), _Asymmetric Synthesis II: More Methods and Applications_ (pp. 383-390). Wiley-VCH.
 
-2. Bigot, A., Williamson, A. E., Gaunt, M. J. **Copper-Catalyzed Asymmetric α-Arylation of N-Acyloxazolidinones**, _Synfacts_ 2011, 1314-1314, DOI: [10.1055/s-0031-1289322](https://www.thieme-connect.com/products/ejournals/abstract/10.1055/s-0031-1289322)
+Bigot, A., Williamson, A. E., Gaunt, M. J. **Copper-Catalyzed Asymmetric α-Arylation of N-Acyloxazolidinones**, _Synfacts_ 2011, 1314-1314, DOI: [10.1055/s-0031-1289322](https://www.thieme-connect.com/products/ejournals/abstract/10.1055/s-0031-1289322)
 
-1. Bigot, A., Williamson, A. E., Gaunt, M. J. **Enantioselective α-arylation of N-acyloxazolidinones with copper(ll)-bisoxazoline catalysts and diaryliodonium salts**, _J. Am. Chem. Soc_. 2011, 133, 13778–13781, DOI: [10.1021/ja206047h](https://pubs.acs.org/doi/10.1021/ja206047h)
+Bigot, A., Williamson, A. E., Gaunt, M. J. **Enantioselective α-arylation of N-acyloxazolidinones with copper(ll)-bisoxazoline catalysts and diaryliodonium salts**, _J. Am. Chem. Soc_. 2011, 133, 13778–13781, DOI: [10.1021/ja206047h](https://pubs.acs.org/doi/10.1021/ja206047h)
 
 
