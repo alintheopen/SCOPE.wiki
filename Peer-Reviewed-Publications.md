@@ -1,5 +1,7 @@
 # SCOPE Group and Collaborations (16)
 
+**Accepted Book Chapters** (6)
+
 Motion, A. & Wallace, L. (Accepted 2022, publication due late 2022). **Science OUTreach: a queer approach to science communication practice**. In Roberson, T., & Orthia, L (Eds), _Queering Science Communication_ (pp. xx-xx). Bristol University Press.
 
 Motion, A. & Sauquet, H. (Accepted 2022, publication due late 2022). **500 Queer Scientists at the Sydney Gay and Lesbian Mardi Gras**. In Roberson, T., & Orthia, L (Eds), _Queering Science Communication_ (pp. xx-xx). Bristol University Press.
@@ -10,9 +12,11 @@ Motion, A., & Downing, E. (Accepted 2021 publication due 2022). **Finding your a
 
 Motion, A., Gordon, T., & Schmid, S. (Accepted 2021 publication due 2022). **Put the slides to one side - replacing static slides with a prop**. In Rowland, S., & Kuchel, L. (Eds), _Teaching Science Students to Communicate: A Practical Guide_ (pp. xx-xx). Springer.
 
-McRae, O., Downing, E., Pullen, R., O'Reilly, C., & Motion, A. **“Easy to join in your pyjamas”: Benefits and Barriers of Online Science Engagement at Australia’s 2020 National Science Week**, _JCOM 21 (03), A01, 2022. DOI:[https://doi.org/10.22323/2.21030201](https://doi.org/10.22323/2.21030201)
-
 Pullen, R., Motion, A., Schmid, S., George-Williams, S., Wilkinson, S. & Leach, S. Accepted for publication (2021). **Digital tools for equitable in-person and remote chemistry learning**. In S. Szteinberg, D. Yehudit & C. Ngai (Eds.), _Digital Learning and Teaching in Chemistry._ Royal Society of Chemistry
+
+Refereed Journal Articles
+
+McRae, O., Downing, E., Pullen, R., O'Reilly, C., & Motion, A. **“Easy to join in your pyjamas”: Benefits and Barriers of Online Science Engagement at Australia’s 2020 National Science Week**, _JCOM 21 (03), A01, 2022. DOI:[https://doi.org/10.22323/2.21030201](https://doi.org/10.22323/2.21030201)
 
 Golumbic, Y. N. & Motion, A. **Expanding the Scope of Citizen Science: Learning and Engagement of Undergraduate Students in a Citizen Science Chemistry Lab**,  _Citizen Science: Theory and Practice_, 6(1), 31, 2021. DOI: [http://doi.org/10.5334/cstp.431](https://theoryandpractice.citizenscienceassociation.org/articles/10.5334/cstp.431/)
 
@@ -32,6 +36,8 @@ George-Williams, S., Motion, A., Pullen, R., Rutledge, P. J., Schmid, S., & Wilk
 O’Reilly, C., Motion, A., & Neto, C. **Looking Thru the Nano Lens: Art, Science and Nature**, _International Journal of Science and Mathematics Education_ 27, 7, 23-33, 2019. DOI: [https://doi.org/10.30722/IJISME.27.07.003](https://openjournals.library.sydney.edu.au/index.php/CAL/article/view/13791)
 
 Katselas, A., Motion, A., O’Reilly, C., & Neto, C. **Chemical curiosity on campus: an Undergraduate Project on the Structure and Wettability of Natural Surfaces**,  _J Chem Ed_. 96, 9, 2019. DOI: [https://pubs.acs.org/doi/10.1021/acs.jchemed.9b00324](https://pubs.acs.org/doi/10.1021/acs.jchemed.9b00324)
+
+**Other Research Outcomes**
 
 # Before SCOPE Group
 *prior to 2019 Alice published as Alice E. Williamson
