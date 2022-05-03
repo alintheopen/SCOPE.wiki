@@ -1,6 +1,6 @@
 # SCOPE Group and Collaborations (16)
 
-**Book Chapters(6 accepted, 0 published)**
+**Book Chapters (6 accepted, 0 published)**
 
 Motion, A. & Wallace, L. (Accepted 2022, publication due late 2022). **Science OUTreach: a queer approach to science communication practice**. In Roberson, T., & Orthia, L (Eds), _Queering Science Communication_ (pp. xx-xx). Bristol University Press.
 
@@ -63,9 +63,12 @@ Smith, C.C., Todd, M. H., Patiny, L., Swain, C., Southan, C., Williamson, A. E. 
 
 Williamson, A. E., Ngouansavanh, T., Pace, R. D. M., Allen, A. E.,  Cuthbertson, J. D. & Gaunt, M. J. **Rapid generation of complex molecular architectures using a Catalytic Enantioselective Dearomatization strategy**, _Synlett_, 2015, 27, 116–120, DOI: [10.1055/s-0035-1560514](https://www.thieme-connect.com/products/ejournals/abstract/10.1055/s-0035-1560514)
 
-
 Bigot, A., Williamson, A. E., Gaunt, M. J. **Copper-Catalyzed Asymmetric α-Arylation of N-Acyloxazolidinones**, _Synfacts_ 2011, 1314-1314, DOI: [10.1055/s-0031-1289322](https://www.thieme-connect.com/products/ejournals/abstract/10.1055/s-0031-1289322)
 
 Bigot, A., Williamson, A. E., Gaunt, M. J. **Enantioselective α-arylation of N-acyloxazolidinones with copper(ll)-bisoxazoline catalysts and diaryliodonium salts**, _J. Am. Chem. Soc_. 2011, 133, 13778–13781, DOI: [10.1021/ja206047h](https://pubs.acs.org/doi/10.1021/ja206047h)
+
+**Book Chapters**
+
+Williamson, A. E. & Gaunt, M. J. (2012). **Oxidative Dearomatisation and Organocatalytic Desymmetrisation** In Christmann, M. & Bräse, S. (Eds), _Asymmetric Synthesis II: More Methods and Applications_ (pp. 383-390). Wiley-VCH.
 
 
