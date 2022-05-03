@@ -10,7 +10,7 @@ Motion, A., & Downing, E. (Accepted 2021 publication due 2022). **Finding your a
 
 Motion, A., Gordon, T., & Schmid, S. (Accepted 2021 publication due 2022). **Put the slides to one side - replacing static slides with a prop**. In Rowland, S., & Kuchel, L. (Eds), _Teaching Science Students to Communicate: A Practical Guide_ (pp. xx-xx). Springer.
 
-McRae, O., Downing, E., Pullen, R., O'Reilly, C., & Motion, A. **“Easy to join in your pyjamas”: Benefits and Barriers of Online Science Engagement at Australia’s 2020 National Science Week**, _Accepted for publication in the Journal of Science Communication 2022_
+McRae, O., Downing, E., Pullen, R., O'Reilly, C., & Motion, A. **“Easy to join in your pyjamas”: Benefits and Barriers of Online Science Engagement at Australia’s 2020 National Science Week**, _JCOM 21 (03), A01, 2022. DOI:[https://doi.org/10.22323/2.21030201](https://doi.org/10.22323/2.21030201)
 
 Pullen, R., Motion, A., Schmid, S., George-Williams, S., Wilkinson, S. & Leach, S. Accepted for publication (2021). **Digital tools for equitable in-person and remote chemistry learning**. In S. Szteinberg, D. Yehudit & C. Ngai (Eds.), _Digital Learning and Teaching in Chemistry._ Royal Society of Chemistry
 
@@ -36,20 +36,20 @@ Katselas, A., Motion, A., O’Reilly, C., & Neto, C. **Chemical curiosity on cam
 # Before SCOPE Group
 *prior to 2019 Alice published as Alice E. Williamson
 
-## Postdoc with Professor Matthew Todd
+## Postdoc with Professor Matthew Todd (4)
 
 Williamson, A.E., Ylioya, P. M., Robertson, M. N., et al., **Open Source Drug Discovery: Highly Potent Antimalarial Compounds Derived from the Tres Cantos Arylpyrroles**, _ACS Cent. Sci.,_ 2016, 2, 687–701, DOI: [10.1021/acscentsci.6b00086](https://pubs.acs.org/doi/10.1021/acscentsci.6b00086)
 
 Smith, C.C., Todd, M. H., Patiny, L., Swain, C., Southan, C., Williamson, A. E. & Clark, A. M. **SCINDR - The SCience INtroDuction Robot that will Connect Open Scientists**,  _Research Ideas and Outcomes_. 2016, DOI: [10.3897/rio.2.e9995](https://riojournal.com/article/9995/)
-
-Williamson, A. E., Ngouansavanh, T., Pace, R. D. M., Allen, A. E.,  Cuthbertson, J. D. & Gaunt, M. J. **Rapid generation of complex molecular architectures using a Catalytic Enantioselective Dearomatization strategy**, _Synlett_, 2015, 27, 116–120, DOI: [10.1055/s-0035-1560514](https://www.thieme-connect.com/products/ejournals/abstract/10.1055/s-0035-1560514)
  
 Badiola, K., Todd, M. H., Williamson, A. E., et al, **Experiences with LabTrove, a researcher-centric ELN**, _Chem. Sci_. 2014, 6, 1614–1629, DOI: [10.1039/C4SC02128B](https://pubs.rsc.org/en/content/articlelanding/2015/sc/c4sc02128b)
 
 Robertson, M.,  Ylioja, P., Woelfle, M., et al, **Open Source Drug Discovery – A Limited Tutorial**, _Parasitology_ 2014, 141, 148–157, DOI: [10.1017/S0031182013001121](https://www.cambridge.org/core/journals/parasitology/article/open-source-drug-discovery-a-limited-tutorial/A3CA6CA689841F99F6559C726A66E9CE)
 
 
-## PhD with Prof Matthew Gaunt
+## PhD with Prof Matthew Gaunt (4)
+
+Williamson, A. E., Ngouansavanh, T., Pace, R. D. M., Allen, A. E.,  Cuthbertson, J. D. & Gaunt, M. J. **Rapid generation of complex molecular architectures using a Catalytic Enantioselective Dearomatization strategy**, _Synlett_, 2015, 27, 116–120, DOI: [10.1055/s-0035-1560514](https://www.thieme-connect.com/products/ejournals/abstract/10.1055/s-0035-1560514)
 
 Williamson, A. E. & Gaunt, M. J. (2012). **Oxidative Dearomatisation and Organocatalytic Desymmetrisation** In Christmann, M. & Bräse, S. (Eds), _Asymmetric Synthesis II: More Methods and Applications_ (pp. 383-390). Wiley-VCH.
 
