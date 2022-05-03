@@ -1,4 +1,4 @@
-# SCOPE GROUP + COLLABORATIONS
+# SCOPE Group and Collaborations
 
 Motion, A. & Wallace, L. (Accepted 2022, publication due late 2022). **Science OUTreach: a queer approach to science communication practice**. In Roberson, T., & Orthia, L (Eds), _Queering Science Communication_ (pp. xx-xx). Bristol University Press.
 
@@ -33,7 +33,7 @@ O’Reilly, C., Motion, A., & Neto, C. **Looking Thru the Nano Lens: Art, Scienc
 
 Katselas, A., Motion, A., O’Reilly, C., & Neto, C. **Chemical curiosity on campus: an Undergraduate Project on the Structure and Wettability of Natural Surfaces**,  _J Chem Ed_. 96, 9, 2019. DOI: [https://pubs.acs.org/doi/10.1021/acs.jchemed.9b00324](https://pubs.acs.org/doi/10.1021/acs.jchemed.9b00324)
 
-### Before SCOPE Group
+# Before SCOPE Group
 *prior to 2019 Alice published as Alice E. Williamson
 
 ## Postdoc with Professor Matthew Todd
