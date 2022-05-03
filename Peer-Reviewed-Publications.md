@@ -16,7 +16,7 @@ Pullen, R., Motion, A., Schmid, S., George-Williams, S., Wilkinson, S. & Leach, 
 
 **Refereed Journal Articles**
 
-McRae, O., Downing, E., Pullen, R., O'Reilly, C., & Motion, A. **“Easy to join in your pyjamas”: Benefits and Barriers of Online Science Engagement at Australia’s 2020 National Science Week**, _JCOM 21 (03), A01, 2022. DOI:[https://doi.org/10.22323/2.21030201](https://doi.org/10.22323/2.21030201)
+McRae, O., Downing, E., Pullen, R., O'Reilly, C., & Motion, A. **“Easy to join in your pyjamas”: Benefits and Barriers of Online Science Engagement at Australia’s 2020 National Science Week**, _JCOM 21 (03), A01, 2022. DOI: [https://doi.org/10.22323/2.21030201](https://doi.org/10.22323/2.21030201)
 
 Golumbic, Y. N. & Motion, A. **Expanding the Scope of Citizen Science: Learning and Engagement of Undergraduate Students in a Citizen Science Chemistry Lab**,  _Citizen Science: Theory and Practice_, 6(1), 31, 2021. DOI: [http://doi.org/10.5334/cstp.431](https://theoryandpractice.citizenscienceassociation.org/articles/10.5334/cstp.431/)
 
@@ -42,9 +42,11 @@ Katselas, A., Motion, A., O’Reilly, C., & Neto, C. **Chemical curiosity on cam
 # Before SCOPE Group
 *prior to 2019 Alice published as Alice E. Williamson
 
-## Postdoc with Professor Matthew Todd (4)
+## Postdoc with Professor Matthew Todd (5)
 
-Williamson, A.E., Ylioya, P. M., Robertson, M. N., et al., **Open Source Drug Discovery: Highly Potent Antimalarial Compounds Derived from the Tres Cantos Arylpyrroles**, _ACS Cent. Sci.,_ 2016, 2, 687–701, DOI: [10.1021/acscentsci.6b00086](https://pubs.acs.org/doi/10.1021/acscentsci.6b00086)
+Tse, E.G., Aithani, L., Anderson, M., Cardoso-Silva, J., et al., **An Open Drug Discovery Competition: Experimental Validation of Predictive Models in a Series of Novel Antimalarials**, _J. Med. Chem._ 2021, 64, 22, 16450–16463. DOI: [https://doi.org/10.1021/acs.jmedchem.1c00313](https://doi.org/10.1021/acs.jmedchem.1c00313)
+
+Williamson, A. E., Ylioya, P. M., Robertson, M. N., et al., **Open Source Drug Discovery: Highly Potent Antimalarial Compounds Derived from the Tres Cantos Arylpyrroles**, _ACS Cent. Sci.,_ 2016, 2, 687–701. DOI: [10.1021/acscentsci.6b00086](https://pubs.acs.org/doi/10.1021/acscentsci.6b00086)
 
 Smith, C.C., Todd, M. H., Patiny, L., Swain, C., Southan, C., Williamson, A. E. & Clark, A. M. **SCINDR - The SCience INtroDuction Robot that will Connect Open Scientists**,  _Research Ideas and Outcomes_. 2016, DOI: [10.3897/rio.2.e9995](https://riojournal.com/article/9995/)
  
