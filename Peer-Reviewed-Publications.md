@@ -1,4 +1,4 @@
-### SCOPE GROUP + COLLABORATIONS
+# SCOPE GROUP + COLLABORATIONS
 
 Motion, A. & Wallace, L. (Accepted 2022, publication due late 2022). **Science OUTreach: a queer approach to science communication practice**. In Roberson, T., & Orthia, L (Eds), _Queering Science Communication_ (pp. xx-xx). Bristol University Press.
 
@@ -36,7 +36,7 @@ Katselas, A., Motion, A., O’Reilly, C., & Neto, C. **Chemical curiosity on cam
 ### Before SCOPE Group
 *prior to 2019 Alice published as Alice E. Williamson
 
-#Postdoc with Professor Matthew Todd
+## Postdoc with Professor Matthew Todd
 
 8. Williamson, A.E., Ylioya, P. M., Robertson, M. N., et al., **Open Source Drug Discovery: Highly Potent Antimalarial Compounds Derived from the Tres Cantos Arylpyrroles**, _ACS Cent. Sci.,_ 2016, 2, 687–701, DOI: [10.1021/acscentsci.6b00086](https://pubs.acs.org/doi/10.1021/acscentsci.6b00086)
 
@@ -49,7 +49,7 @@ Katselas, A., Motion, A., O’Reilly, C., & Neto, C. **Chemical curiosity on cam
 4. Robertson, M.,  Ylioja, P., Woelfle, M., et al, **Open Source Drug Discovery – A Limited Tutorial**, _Parasitology_ 2014, 141, 148–157, DOI: [10.1017/S0031182013001121](https://www.cambridge.org/core/journals/parasitology/article/open-source-drug-discovery-a-limited-tutorial/A3CA6CA689841F99F6559C726A66E9CE)
 
 
-# PhD with Prof Matthew Gaunt
+## PhD with Prof Matthew Gaunt
 
 3. Williamson, A. E. & Gaunt, M. J. (2012). **Oxidative Dearomatisation and Organocatalytic Desymmetrisation** In Christmann, M. & Bräse, S. (Eds), _Asymmetric Synthesis II: More Methods and Applications_ (pp. 383-390). Wiley-VCH.
 
