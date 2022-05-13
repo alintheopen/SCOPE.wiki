@@ -20,7 +20,7 @@ All resources created to support each our chapters can be found below and freely
 ## Finding your authentic voice
 **Alice Motion** and Ellie Downing
 
-[Worksheet 3: Finding your authentic voice](https://docs.google.com/document/d/15NoNzUIn8G4kXeZ2edAZ9UdW9dB2LrjJubsW3GjIHow/edit)
+[Worksheet 3: Finding your authentic voice](https://github.com/alintheopen/SCOPE/files/8684471/WORKSHEET_.Finding.Your.Authentic.Voice.pdf)
 
 ## Put the slides to one side – replacing static slides with a prop
 **Alice Motion**, Tom Gordon and Siegbert Schmid
