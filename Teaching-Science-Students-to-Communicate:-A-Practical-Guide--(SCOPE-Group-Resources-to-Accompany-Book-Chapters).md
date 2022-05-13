@@ -15,8 +15,7 @@ All resources created to support each our chapters can be found below and freely
 
 [Worksheet 1: Short, Sharp Science Stories](https://github.com/alintheopen/SCOPE/files/8684422/WORKSHEET_.Short.Sharp.Science.Stories.pdf)
 
-[Worksheet 2: One-Line Stories](https://docs.google.com/document/d/1rNCeSA2ElQAX-wFpjNDGqeepAl8x6FJnuuEgajaiLLg/edit)
-
+[Worksheet 2: One-Line Stories](https://github.com/alintheopen/SCOPE/files/8684451/_WORKSHEET_.One.Line.Stories.pdf)
 
 ## Finding your authentic voice
 **Alice Motion** and Ellie Downing
