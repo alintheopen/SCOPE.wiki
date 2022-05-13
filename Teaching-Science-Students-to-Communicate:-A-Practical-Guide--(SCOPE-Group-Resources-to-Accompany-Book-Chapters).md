@@ -15,6 +15,8 @@ All resources created to support each our chapters can be found below and freely
 
 [Worksheet 1: Short, Sharp Science Stories](https://docs.google.com/document/d/1utGOH4wgOQ7N1jOjU7o3TesBDxAOfZETeFFAB9AsUBA/edit#)
 
+[WORKSHEET_ Short Sharp Science Stories.pdf](https://github.com/alintheopen/SCOPE/files/8684422/WORKSHEET_.Short.Sharp.Science.Stories.pdf)
+
 [Worksheet 2: One-Line Stories](https://docs.google.com/document/d/1rNCeSA2ElQAX-wFpjNDGqeepAl8x6FJnuuEgajaiLLg/edit)
 
 
