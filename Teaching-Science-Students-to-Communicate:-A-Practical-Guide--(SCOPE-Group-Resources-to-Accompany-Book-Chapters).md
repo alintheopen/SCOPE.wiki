@@ -29,7 +29,7 @@ All resources created to support each our chapters can be found below and freely
 
 [Worksheet 4: Put the slides to one side](https://github.com/alintheopen/SCOPE/files/8696135/WORKSHEET_.Put.The.Slides.To.One.Side.pdf)
 
-[Example Rubric 1: Put the slides to one side](https://docs.google.com/document/d/1RdouFhg-QVN7m6bxM4fknI31403U-3x-TBGoqILOu1I/edit)
+[Example Rubric 1: Put the slides to one side](https://github.com/alintheopen/SCOPE/files/8696169/EXAMPLE.RUBRIC.pdf)
 
 
 Some examples of the use of props, demonstrations or models to communicate science:
