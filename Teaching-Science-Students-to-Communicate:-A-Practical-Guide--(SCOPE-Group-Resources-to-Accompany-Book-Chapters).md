@@ -26,8 +26,7 @@ All resources created to support each our chapters can be found below and freely
 **Alice Motion**, Tom Gordon and Siegbert Schmid
 
 [Instructor Notes: Put the slides to one side](https://docs.google.com/document/d/1US8iAQIvNx_GMksREv93vaEe4WYYeowTK14KDMyhlqE/edit)
-
-[Worksheet 4: Put the slides to one side](https://docs.google.com/document/d/1y2m6LsQNUJENjupB4HQy9dMf6W7c-0Sm9mpLDL9Yr2g/edit)
+[Worksheet 4: Put the slides to one side](https://github.com/alintheopen/SCOPE/files/8696135/WORKSHEET_.Put.The.Slides.To.One.Side.pdf)
 
 [Example Rubric 1: Put the slides to one side](https://docs.google.com/document/d/1RdouFhg-QVN7m6bxM4fknI31403U-3x-TBGoqILOu1I/edit)
 
