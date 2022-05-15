@@ -25,7 +25,7 @@ All resources created to support each our chapters can be found below and freely
 ## Put the slides to one side – replacing static slides with a prop
 **Alice Motion**, Tom Gordon and Siegbert Schmid
 
-[Instructor Notes: Put the slides to one side](https://docs.google.com/document/d/1US8iAQIvNx_GMksREv93vaEe4WYYeowTK14KDMyhlqE/edit)
+[Instructor Notes: Put the slides to one side](https://github.com/alintheopen/SCOPE/files/8696298/INSTUCTOR.NOTES_.Put.The.Slides.To.One.Side.pdf)
 
 [Worksheet 4: Put the slides to one side](https://github.com/alintheopen/SCOPE/files/8696135/WORKSHEET_.Put.The.Slides.To.One.Side.pdf)
 
