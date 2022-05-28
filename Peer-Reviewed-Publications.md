@@ -18,7 +18,7 @@ _**Pullen, R.,**_ Motion, A., Schmid, S., George-Williams, S., Wilkinson, S. & L
 **Refereed Journal Articles (1 accepted, 10 published)**
 **bold** denotes first author, _italics_ denotes corresponding author
 
-_Weaver, A., Firmer, G._, **Motion, A.,** O'Regan, J., O'Reilly, C., & Yeadon, D. **Sounding out science: the sonaphor and electronic sound design as a learning tool in secondary science**, Accepted Postdigital Science and Educations, May 2022
+**Weaver, A., Firmer, G.**, _Motion, A.,_ O'Regan, J., O'Reilly, C., & Yeadon, D. **Sounding out science: the sonaphor and electronic sound design as a learning tool in secondary science**, Accepted Postdigital Science and Educations, May 2022
 
 McRae, O., Downing, E., Pullen, R., O'Reilly, C., & Motion, A. **“Easy to join in your pyjamas”: Benefits and Barriers of Online Science Engagement at Australia’s 2020 National Science Week**, _JCOM 21 (03), A01, 2022. DOI: [https://doi.org/10.22323/2.21030201](https://doi.org/10.22323/2.21030201)
 
