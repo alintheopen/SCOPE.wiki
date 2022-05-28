@@ -20,9 +20,9 @@ _**Pullen, R.,**_ Motion, A., Schmid, S., George-Williams, S., Wilkinson, S. & L
 
 **Weaver, A., Firmer, G.**, _Motion, A.,_ O'Regan, J., O'Reilly, C., & Yeadon, D. **Sounding out science: the sonaphor and electronic sound design as a learning tool in secondary science**, Accepted Postdigital Science and Educations, May 2022
 
-McRae, O., Downing, E., Pullen, R., O'Reilly, C., & Motion, A. **“Easy to join in your pyjamas”: Benefits and Barriers of Online Science Engagement at Australia’s 2020 National Science Week**, _JCOM 21 (03), A01, 2022. DOI: [https://doi.org/10.22323/2.21030201](https://doi.org/10.22323/2.21030201)
+**McRae, O.,** Downing, E., Pullen, R., O'Reilly, C., & _Motion, A._ **“Easy to join in your pyjamas”: Benefits and Barriers of Online Science Engagement at Australia’s 2020 National Science Week**, _JCOM 21 (03), A01, 2022. DOI: [https://doi.org/10.22323/2.21030201](https://doi.org/10.22323/2.21030201)
 
-Golumbic, Y. N. & Motion, A. **Expanding the Scope of Citizen Science: Learning and Engagement of Undergraduate Students in a Citizen Science Chemistry Lab**,  _Citizen Science: Theory and Practice_, 6(1), 31, 2021. DOI: [http://doi.org/10.5334/cstp.431](https://theoryandpractice.citizenscienceassociation.org/articles/10.5334/cstp.431/)
+_**Golumbic, Y. N**. & Motion, A._ **Expanding the Scope of Citizen Science: Learning and Engagement of Undergraduate Students in a Citizen Science Chemistry Lab**,  _Citizen Science: Theory and Practice_, 6(1), 31, 2021. DOI: [http://doi.org/10.5334/cstp.431](https://theoryandpractice.citizenscienceassociation.org/articles/10.5334/cstp.431/)
 
 **_Roger, E._** & Motion, A, **Citizen science and cities: an overview of projects focused on urban Australia**, 
 _Urban Ecosyst_, 2021. DOI: [https://doi.org/10.1007/s11252-021-01187-3](https://doi.org/10.1007/s11252-021-01187-3)
