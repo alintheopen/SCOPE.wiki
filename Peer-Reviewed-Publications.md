@@ -1,19 +1,4 @@
-# SCOPE Group and Collaborations (17)
-
-**Book Chapters (6 accepted, 0 published)**
-**bold** denotes first author, _italics_ denotes corresponding author
-
-_**Motion, A**_. & Wallace, L. (Accepted 2022, publication due late 2022). **Science OUTreach: a queer approach to science communication practice**. In Roberson, T., & Orthia, L (Eds), _Queering Science Communication_ (pp. xx-xx). Bristol University Press.
-
-_**Motion, A**_. & Sauquet, H. (Accepted 2022, publication due late 2022). **500 Queer Scientists at the Sydney Gay and Lesbian Mardi Gras**. In Roberson, T., & Orthia, L (Eds), _Queering Science Communication_ (pp. xx-xx). Bristol University Press.
-
-_**Motion, A.,**_ Golumbic, Y., Pullen, R., & Rutledge, P. (Accepted 2021 publication due 2022). **One-line stories as connections between slides**. In Rowland, S., & Kuchel, L. (Eds), _Teaching Science Students to Communicate: A Practical Guide_ (pp. xx-xx). Springer.
-
-_**Motion, A.,**_ & Downing, E. (Accepted 2021 publication due 2022). **Finding your authentic voice**. In Rowland, S., & Kuchel, L. (Eds), _Teaching Science Students to Communicate: A Practical Guide_ (pp. xx-xx). Springer.
-
-_**Motion, A.,**_ Gordon, T., & Schmid, S. (Accepted 2021 publication due 2022). **Put the slides to one side - replacing static slides with a prop**. In Rowland, S., & Kuchel, L. (Eds), _Teaching Science Students to Communicate: A Practical Guide_ (pp. xx-xx). Springer.
-
-_**Pullen, R.,**_ Motion, A., Schmid, S., George-Williams, S., Wilkinson, S. & Leach, S. Accepted for publication (2021). **Digital tools for equitable in-person and remote chemistry learning**. In S. Szteinberg, D. Yehudit & C. Ngai (Eds.), _Digital Learning and Teaching in Chemistry._ Royal Society of Chemistry
+# SCOPE Group and Collaborations (17: 11 journal articles and 6 book chapters)
 
 **Refereed Journal Articles (1 accepted, 10 published)**
 **bold** denotes first author, _italics_ denotes corresponding author
@@ -41,14 +26,29 @@ George-Williams, S., Motion, A., **Pullen, R.,** Rutledge, P. J., **Schmid, S.,*
 
 **Katselas, A.**, Motion, A., O’Reilly, C., & _Neto, C._ **Chemical curiosity on campus: an Undergraduate Project on the Structure and Wettability of Natural Surfaces**,  _J Chem Ed_. 96, 9, 2019. DOI: [https://pubs.acs.org/doi/10.1021/acs.jchemed.9b00324](https://pubs.acs.org/doi/10.1021/acs.jchemed.9b00324)
 
+**Book Chapters (6 accepted, 0 published)**
+**bold** denotes first author, _italics_ denotes corresponding author
+
+_**Motion, A**_. & Wallace, L. (Accepted 2022, publication due late 2022). **Science OUTreach: a queer approach to science communication practice**. In Roberson, T., & Orthia, L (Eds), _Queering Science Communication_ (pp. xx-xx). Bristol University Press.
+
+_**Motion, A**_. & Sauquet, H. (Accepted 2022, publication due late 2022). **500 Queer Scientists at the Sydney Gay and Lesbian Mardi Gras**. In Roberson, T., & Orthia, L (Eds), _Queering Science Communication_ (pp. xx-xx). Bristol University Press.
+
+_**Motion, A.,**_ Golumbic, Y., Pullen, R., & Rutledge, P. (Accepted 2021 publication due 2022). **One-line stories as connections between slides**. In Rowland, S., & Kuchel, L. (Eds), _Teaching Science Students to Communicate: A Practical Guide_ (pp. xx-xx). Springer.
+
+_**Motion, A.,**_ & Downing, E. (Accepted 2021 publication due 2022). **Finding your authentic voice**. In Rowland, S., & Kuchel, L. (Eds), _Teaching Science Students to Communicate: A Practical Guide_ (pp. xx-xx). Springer.
+
+_**Motion, A.,**_ Gordon, T., & Schmid, S. (Accepted 2021 publication due 2022). **Put the slides to one side - replacing static slides with a prop**. In Rowland, S., & Kuchel, L. (Eds), _Teaching Science Students to Communicate: A Practical Guide_ (pp. xx-xx). Springer.
+
+_**Pullen, R.,**_ Motion, A., Schmid, S., George-Williams, S., Wilkinson, S. & Leach, S. Accepted for publication (2021). **Digital tools for equitable in-person and remote chemistry learning**. In S. Szteinberg, D. Yehudit & C. Ngai (Eds.), _Digital Learning and Teaching in Chemistry._ Royal Society of Chemistry
+
 **Other Research Outcomes (1)**
 
 **Haklay, M.,** Motion, A., Balázs, B., et al. **ECSA's Characteristics of Citizen Science**, DOI: [https://doi.org/10.5281/zenodo.3758668](https://doi.org/10.5281/zenodo.3758668)
 
-# Before SCOPE Group
+# Before SCOPE Group (7 peer reviewed journal articles or book chapters)
 *prior to 2019 Alice published as Alice E. Williamson
 
-## Postdoc with Professor Matthew Todd (5)
+## Postdoc with Professor Matthew Todd (5: 4 Journal Articles, 1 Other)
 
 **Refereed Journal Articles (4)**
 
@@ -64,7 +64,7 @@ George-Williams, S., Motion, A., **Pullen, R.,** Rutledge, P. J., **Schmid, S.,*
 
 Smith, C.C., Todd, M. H., Patiny, L., Swain, C., Southan, C., Williamson, A. E. & Clark, A. M. **SCINDR - The SCience INtroDuction Robot that will Connect Open Scientists**,  _Research Ideas and Outcomes_. 2016, DOI: [10.3897/rio.2.e9995](https://riojournal.com/article/9995/)
 
-## PhD with Prof Matthew Gaunt (4)
+## PhD with Prof Matthew Gaunt (4: 2 Journal Articles, 1 book chapter, 1 Other)
 
 **Refereed Journal Articles (2)**
 
