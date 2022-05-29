@@ -1,6 +1,6 @@
 # SCOPE Group and Collaborations (17: 11 journal articles and 6 book chapters)
 
-**Refereed Journal Articles (1 accepted, 10 published)**
+**Refereed Journal Articles (11: 10 published, 1 accepted)**
 **bold** denotes first author, _italics_ denotes corresponding author
 
 **Weaver, A., Firmer, G.**, _Motion, A.,_ O'Regan, J., O'Reilly, C., & Yeadon, D. **Sounding out science: the sonaphor and electronic sound design as a learning tool in secondary science**, Accepted Postdigital Science and Educations, May 2022
@@ -26,7 +26,7 @@ George-Williams, S., Motion, A., **Pullen, R.,** Rutledge, P. J., **Schmid, S.,*
 
 **Katselas, A.**, Motion, A., O’Reilly, C., & _Neto, C._ **Chemical curiosity on campus: an Undergraduate Project on the Structure and Wettability of Natural Surfaces**,  _J Chem Ed_. 96, 9, 2019. DOI: [https://pubs.acs.org/doi/10.1021/acs.jchemed.9b00324](https://pubs.acs.org/doi/10.1021/acs.jchemed.9b00324)
 
-**Book Chapters (6 accepted, 0 published)**
+**Book Chapters (6: 0 published, 6 accepted)**
 **bold** denotes first author, _italics_ denotes corresponding author
 
 _**Motion, A**_. & Wallace, L. (Accepted 2022, publication due late 2022). **Science OUTreach: a queer approach to science communication practice**. In Roberson, T., & Orthia, L (Eds), _Queering Science Communication_ (pp. xx-xx). Bristol University Press.
@@ -50,7 +50,7 @@ _**Pullen, R.,**_ Motion, A., Schmid, S., George-Williams, S., Wilkinson, S. & L
 
 ## Postdoc with Professor Matthew Todd (5: 4 Journal Articles, 1 Other)
 
-**Refereed Journal Articles (4)**
+**Refereed Journal Articles (4: 4 published)**
 
 **Tse, E.G.,** Aithani, L., Anderson, M., Cardoso-Silva, J., et al., **An Open Drug Discovery Competition: Experimental Validation of Predictive Models in a Series of Novel Antimalarials**, _J. Med. Chem._ 2021, 64, 22, 16450–16463. DOI: [https://doi.org/10.1021/acs.jmedchem.1c00313](https://doi.org/10.1021/acs.jmedchem.1c00313)
 
@@ -66,13 +66,13 @@ Smith, C.C., Todd, M. H., Patiny, L., Swain, C., Southan, C., Williamson, A. E. 
 
 ## PhD with Prof Matthew Gaunt (4: 2 Journal Articles, 1 book chapter, 1 Other)
 
-**Refereed Journal Articles (2)**
+**Refereed Journal Articles (2: 2 published)**
 
 **Williamson, A. E.**, Ngouansavanh, T., Pace, R. D. M., Allen, A. E.,  Cuthbertson, J. D. & _Gaunt, M. J._ **Rapid generation of complex molecular architectures using a Catalytic Enantioselective Dearomatization strategy**, _Synlett_, 2015, 27, 116–120, DOI: [10.1055/s-0035-1560514](https://www.thieme-connect.com/products/ejournals/abstract/10.1055/s-0035-1560514)
 
 **Bigot, A.,** Williamson, A. E., _Gaunt, M. J._ **Enantioselective α-arylation of N-acyloxazolidinones with copper(ll)-bisoxazoline catalysts and diaryliodonium salts**, _J. Am. Chem. Soc_. 2011, 133, 13778–13781, DOI: [10.1021/ja206047h](https://pubs.acs.org/doi/10.1021/ja206047h)
 
-**Book Chapters (1)**
+**Book Chapters (1: 1 published)**
 
 **Williamson, A. E.** & _Gaunt, M. J._ (2012). **Oxidative Dearomatisation and Organocatalytic Desymmetrisation** In Christmann, M. & Bräse, S. (Eds), _Asymmetric Synthesis II: More Methods and Applications_ (pp. 383-390). Wiley-VCH.
 
