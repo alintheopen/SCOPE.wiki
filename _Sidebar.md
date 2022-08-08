@@ -20,6 +20,8 @@
 
 [Evaluation of Physical and Virtual Kickstart Spectroscopy Programs](https://github.com/alintheopen/SCOPE/issues/12)
 
+[GitHub as an electronic laboratory notebook for real-time collaboration and open access ](https://github.com/alintheopen/SCOPE/projects/9)
+
 # Outreach and Events
 [Upcoming Events](https://github.com/alintheopen/SCOPE/wiki/Upcoming-Events)
 
