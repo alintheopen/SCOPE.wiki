@@ -1,9 +1,9 @@
 # SCOPE Group and Collaborations (17: 11 journal articles and 6 book chapters)
 
-**Refereed Journal Articles (11: 10 published, 1 accepted)**
+**Refereed Journal Articles (11)**
 **bold** denotes first author, _italics_ denotes corresponding author
 
-**Weaver, A., Firmer, G.**, _Motion, A.,_ O'Regan, J., O'Reilly, C., & Yeadon, D. **Sounding out science: the sonaphor and electronic sound design as a learning tool in secondary science**, _Accepted Postdigital Science and Education_, May 2022
+**Weaver, A., Firmer, G.**, _Motion, A.,_ O'Regan, J., O'Reilly, C., & Yeadon, D. **Sounding Out Science: the Sonaphor and Electronic Sound Design as a Learning Tool in Secondary Science**, _Postdigit Sci Educ_ (2022). DOI: [https://doi.org/10.1007/s42438-022-00321-4](https://doi.org/10.1007/s42438-022-00321-4)
 
 **McRae, O.,** Downing, E., Pullen, R., O'Reilly, C., & _Motion, A._ **“Easy to join in your pyjamas”: Benefits and Barriers of Online Science Engagement at Australia’s 2020 National Science Week**, _JCOM 21_ (03), A01, 2022. DOI: [https://doi.org/10.22323/2.21030201](https://doi.org/10.22323/2.21030201)
 
