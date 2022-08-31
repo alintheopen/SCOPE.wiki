@@ -1,7 +1,9 @@
-# SCOPE Group and Collaborations (17: 11 journal articles and 6 book chapters)
+# SCOPE Group and Collaborations (18: 12 journal articles and 6 book chapters)
 
-**Refereed Journal Articles (11)**
+**Refereed Journal Articles (12: 11 published, 1 accepted)**
 **bold** denotes first author, _italics_ denotes corresponding author
+
+Golumbic, Y.N., Motion, A., Chau, A., Choi, L., D'Silva, D., Ho, J., Nielsen, M., Shi, K., Son, C.D., Wu, O., Zhang, S., Zheng, D. and Scroggie, K.R. **Self-Reflection Promotes Learning in Citizen Science and Serves as an Effective Assessment Tool,** _Computers & Education Open_ (Accepted August 2022)
 
 **Weaver, A., Firmer, G.**, _Motion, A.,_ O'Regan, J., O'Reilly, C., & Yeadon, D. **Sounding Out Science: the Sonaphor and Electronic Sound Design as a Learning Tool in Secondary Science**, _Postdigit Sci Educ_ (2022). DOI: [https://doi.org/10.1007/s42438-022-00321-4](https://doi.org/10.1007/s42438-022-00321-4)
 
