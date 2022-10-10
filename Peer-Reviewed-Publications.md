@@ -3,7 +3,7 @@
 **Refereed Journal Articles (12: 11 published, 1 accepted)**
 **bold** denotes first author, _italics_ denotes corresponding author
 
-Golumbic, Y.N., Motion, A., Chau, A., Choi, L., D'Silva, D., Ho, J., Nielsen, M., Shi, K., Son, C.D., Wu, O., Zhang, S., Zheng, D. and Scroggie, K.R. **Self-Reflection Promotes Learning in Citizen Science and Serves as an Effective Assessment Tool,** _Computers & Education Open_ Volume 3, 2022, 100104. DOI: [https://doi.org/10.1016/j.caeo.2022.100104](https://doi-org.ezproxy.library.sydney.edu.au/10.1016/j.caeo.2022.100104)
+_**Golumbic, Y.N.**_, Motion, A., Chau, A., Choi, L., D'Silva, D., Ho, J., Nielsen, M., Shi, K., Son, C.D., Wu, O., Zhang, S., Zheng, D. and Scroggie, K.R. **Self-Reflection Promotes Learning in Citizen Science and Serves as an Effective Assessment Tool,** _Computers & Education Open_ Volume 3, 2022, 100104. DOI: [https://doi.org/10.1016/j.caeo.2022.100104](https://doi-org.ezproxy.library.sydney.edu.au/10.1016/j.caeo.2022.100104)
 
 **Weaver, A., Firmer, G.**, _Motion, A.,_ O'Regan, J., O'Reilly, C., & Yeadon, D. **Sounding Out Science: the Sonaphor and Electronic Sound Design as a Learning Tool in Secondary Science**, _Postdigit Sci Educ_ (2022). DOI: [https://doi.org/10.1007/s42438-022-00321-4](https://doi.org/10.1007/s42438-022-00321-4)
 
