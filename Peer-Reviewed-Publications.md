@@ -1,6 +1,6 @@
 # SCOPE Group and Collaborations (18: 12 journal articles and 6 book chapters)
 
-**Refereed Journal Articles (12: 11 published, 1 accepted)**
+**Refereed Journal Articles (12: 12 published, 0 accepted)**
 **bold** denotes first author, _italics_ denotes corresponding author
 
 _**Golumbic, Y.N.**_, Motion, A., Chau, A., Choi, L., D'Silva, D., Ho, J., Nielsen, M., Shi, K., Son, C.D., Wu, O., Zhang, S., Zheng, D. and Scroggie, K.R. **Self-Reflection Promotes Learning in Citizen Science and Serves as an Effective Assessment Tool,** _Computers & Education Open_ Volume 3, 2022, 100104. DOI: [https://doi.org/10.1016/j.caeo.2022.100104](https://doi-org.ezproxy.library.sydney.edu.au/10.1016/j.caeo.2022.100104)
