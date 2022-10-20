@@ -26,6 +26,10 @@
 
 [GitHub as an electronic laboratory notebook for real-time collaboration and open access ](https://github.com/alintheopen/SCOPE/projects/9)
 
+# In The Media
+
+[A/Prof Alice Motion](https://github.com/alintheopen/SCOPE/wiki/In-the-Media:-Alice-Motion)
+
 # Outreach and Events
 [Upcoming Events](https://github.com/alintheopen/SCOPE/wiki/Upcoming-Events)
 
