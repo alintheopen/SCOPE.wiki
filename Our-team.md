@@ -29,7 +29,9 @@ Klementine completed her Honours (Class I) in the SCOPE and Rutledge groups in 2
 
 Thant Sin Phway is completing her Honours in the SCOPE Group with Alice from August 2021 to June 2022. Her research is part of the bigger project [‘Learning By Doing’](https://lbdscience.com/), which aims to design, implement, and assess citizen science learning programs and frameworks for primary and secondary school students. Her project has two parts, and the first is to identify learning outcomes and impacts for students in engaging them with citizen science. Secondly, it is to find out how citizen science programs in schools can be evaluated and assess students’ learning. 
 
-# Some of the amazing people we've worked with :
+# Some of amazing people we've worked with and what they're up to now:
+
+### Former Postdocs
 
 ### Dr Kymberley Scroggie
 <img src="https://user-images.githubusercontent.com/61669512/76715635-530ca080-6781-11ea-9d71-16ae82ad3483.jpg" width="250">
@@ -37,15 +39,22 @@ Thant Sin Phway is completing her Honours in the SCOPE Group with Alice from Aug
 
 Kymberley is primarily involved in the Breaking Good Project. As a coordinator she helps in the organisation of the program. Currently, she is conducting a literature review on overprices medicines which will be used to identify possible medicines that can be the basis of new Breaking Good projects and is finalising the GitHub for Breaking Good. An organic chemist Kymberley is also working on the synthesis of anti-malarial compounds and is involved in Open Source Malaria. Outside of the University, Kymberley is an avid hiker having spent 5 months last year living out of a backpack and hiking over 3000 kms of the Pacific Crest Trail! She loves animals, in particular ducks, and plants and lives to eat.
 
+
+### Dr Yaela Golumbic
+
+### FORMER HONOURS AND PHD STUDENTS
+
+### Sebastian Leach
+
+Sebastian completed his Honour’s project (Hons. class I) in 2020 with Alice. His project [(linked here)](https://github.com/alintheopen/SCOPE/wiki/Research-Study:-What-are-teachers-missing%3F-Assessing-availability-and-quality-of-educational-resources-within-high-school-science-classrooms-in-Australia-to-develop-teaching-tools) involved two parts. For the first part, he surveyed high school science teachers on their available classroom resources, and the strategies they employed and analysed these findings under the lens of equity. For the second part, he reviewed specific methods for chemistry education at a distance. Currently, he is pursuing his Masters of Teaching (Secondary) and is set to graduate as a fully fledged biology and chemistry teacher by 2022. 
+
+
 ### Ellie Downing
 <img src="https://avatars3.githubusercontent.com/u/61718830?s=460&v=4" alt="Ellie Downing" width="250">
 
 
 Ellie is a science communicator and museum educator, with a research focus on experiences and expectations of science within the museum context. Her research aims to demonstrate the capacity of science communication to achieve non-science related goals, and finding innovative ways to make science meaningful and accessible for non-scientifically inclined audiences. Her PhD is exploring how to communicate ‘bad science news’, such as climate change, in a way that builds communities.
 
-### Sebastian Leach
-
-Sebastian completed his Honour’s project (Hons. class I) in 2020 with Alice. His project [(linked here)](https://github.com/alintheopen/SCOPE/wiki/Research-Study:-What-are-teachers-missing%3F-Assessing-availability-and-quality-of-educational-resources-within-high-school-science-classrooms-in-Australia-to-develop-teaching-tools) involved two parts. For the first part, he surveyed high school science teachers on their available classroom resources, and the strategies they employed and analysed these findings under the lens of equity. For the second part, he reviewed specific methods for chemistry education at a distance. Currently, he is pursuing his Masters of Teaching (Secondary) and is set to graduate as a fully fledged biology and chemistry teacher by 2022. 
-
+### FORMER UNDERGRADUATE STUDENTS
 
 
