@@ -2,19 +2,38 @@ Scroll through to see work the SCOPE Group has presented conferences and seminar
 
 # 2022
 
+**ASERA**
+
+Raising a scientifically literate and culturally competent population: are senior chemistry courses in Australia up the the task? **<u>Genevieve Firmer</u>**, Alice Motion, Siggi Schmid (Talk)
+
+The 'Sonaphor' as a tool for secondary science education using sound - **<u>Alice Motion</u>**, Alexis Weaver, Genevieve Firmer, Chiara O'Reilly, Daniel Yeadon, Jadey O'Reagen (Talk)
+
+Sonaphors
+
 **RACI Congress**
 
 [Making Molecules That Matter: Fighting Mycetoma in The Undergraduate Laboratory](https://github.com/alintheopen/SCOPE/files/8149680/Scroggie_Abstract_RACI2022.pdf) - **<u>Kymberley R. Scroggie</u>**, Shane Wilkinson, Ma Jingyi, Julius Adamson, Hung Phat Duong, Genevieve Firmer, Sebastian Leach, Matthew H. Todd, Wendy van de Sande and Alice Motion (submitted, talk)
 
+Raising the Next Generation of Chemists: Are Australian senior secondary courses adequate? - **<u>Genevieve Firmer</u>**, Alice Motion, Siggi Schmid (Talk)
+
+Sounding Out Science: Exploring Sound Design in Secondary Science Education - **<u>Alice Motion</u>**, Alexis Weaver, Genevieve Firmer, Chiara O'Reilly, Daniel Yeadon, Jadey O'Reagen (Talk)
+
 
 # 2021
+
 **EMCR Symposium at Westmead Research Hub**
 
 [Making Molecules That Matter: Open Source Drug Discovery in Undergraduate Laboratories](https://github.com/alintheopen/SCOPE/files/8149656/Scroggie_EMCR_Symposium_Westmead.pdf) - **<u>Kymberley R. Scroggie</u>** (Talk)
 
+**AARE**
+
+The Australian Chemistry Curriculum: A Comparative Analysis of State Syllabi - **<u>Genevieve Firmer</u>**, Alice Motion, Siggi Schmid (Talk)
+
 **CitSci Virtual**
 
 [Breaking Traditional Scientific Boundaries with Open Citizen Science](https://github.com/alintheopen/SCOPE/files/8149668/Final_Article.pdf) - **<u>Kymberley R. Scroggie</u>**, Yaela N. Golumbic and Alice Motion (Article/Poster)
+
+
 
 
 **CitSciOz**
