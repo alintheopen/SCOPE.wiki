@@ -27,14 +27,21 @@ Sounding Out Science: Exploring Sound Design in Secondary Science Education - **
 
 The Australian Chemistry Curriculum: A Comparative Analysis of State Syllabi - **<u>Genevieve Firmer</u>**, Alice Motion, Siggi Schmid (Talk)
 
+**STANSW Stage 6 Conference**
+
+Take it from the Top: Tackling Module 1 of the Stage 6 Chemistry Curriculum - **<u>Reyne Pullen, Genevieve Firmer</u>** (Workshop)
+
+Using the Socratic Method to introduce students to the Mole Concept - **<u>Genevieve Firmer</u>** (Workshop)
+
 **CitSci Virtual**
 
 [Breaking Traditional Scientific Boundaries with Open Citizen Science](https://github.com/alintheopen/SCOPE/files/8149668/Final_Article.pdf) - **<u>Kymberley R. Scroggie</u>**, Yaela N. Golumbic and Alice Motion (Article/Poster)
 
-
-
+Engaging School Students in Investigating the World's Most Important Medicines - **<u>Genevieve Firmer</u>**, Kymberley R. Scroggie, Yaela N. Golumbic, Alice Motion (Poster)
 
 **CitSciOz**
+
+[Citizen Science as a Tool for Chemistry Education: Using a Virtual Workshop to Engage Secondary Students in Open-Source Drug Discovery](https://youtu.be/CW0bUv5oSpU) - **<u>Genevieve Firmer</u>**, Kymberley R. Scroggie, Yaela N. Golumbic, Alice Motion (Talk)
 
 [Citizen Science in the Classroom: Obstacles and Opportunities](https://github.com/alintheopen/SCOPE/files/8149660/Scroggie_Workshop_Abstract.pdf) - **<u>Kymberley R. Scroggie, Yaela N. Golumbic, Genevieve Firmer and Alice Motion</u>** (Workshop)
 
@@ -46,6 +53,11 @@ The Australian Chemistry Curriculum: A Comparative Analysis of State Syllabi - *
 **SCANZ**
 
 Science Improv - Olivia McRae
+
+**RACI Chemistry Education Symposium**
+
+Citizen Science as a Tool for Chemistry Education: Using a Virtual Workshop to Engage Secondary Students in Open-Source Drug Discovery - **<u>Genevieve Firmer</u>**, Kymberley R. Scroggie, Yaela N. Golumbic, Alice Motion (Talk)
+
 
 # 2020
 
