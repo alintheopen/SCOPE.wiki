@@ -16,6 +16,8 @@ Raising the Next Generation of Chemists: Are Australian senior secondary courses
 
 Sounding Out Science: Exploring Sound Design in Secondary Science Education - **<u>Alice Motion</u>**, Alexis Weaver, Genevieve Firmer, Chiara O'Reilly, Daniel Yeadon, Jadey O'Reagen (Talk)
 
+[Real-time collaboration using GitHub as an open-access electronic laboratory notebook](https://github.com/alintheopen/SCOPE/issues/23) - **<u>Klementine Burrell-Sander<u>**, Kymberley Scroggie, Peter Rutledge, Alice Motion (Poster)
+
 
 # 2021
 
