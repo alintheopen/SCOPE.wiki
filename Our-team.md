@@ -39,6 +39,8 @@ Kymberley is primarily involved in the [Breaking Good Project](https://www.break
 
 ### Dr Yaela Golumbic
 
+<img src="https://user-images.githubusercontent.com/68259575/197080297-c8924f94-1469-4473-a671-70b4ed9c4fe9.jpg" alt="Yaela Golumbic" width="250">
+
 Dr. Yaela Golumbic wass a research fellow at the University of Sydney and lead the [Learning by Doing](https://lbdscience.com/) research and management. Her research emphasizes on citizen science as a way for enhancing public engagement with science, making science accessible and relevant to peoples’ day-to-day lives, and creating a dialogue between scientists and publics. Yaela is now the Head of Citizen Science Research at The Steinhardt Museum of Natural History in Tel Aviv. You can find Yaela on [LinkedIn](https://www.linkedin.com/in/yaela-golumbic/), [Twitter](https://twitter.com/yaelago1) and [ResearchGate](https://www.researchgate.net/profile/Yaela-Golumbic).
 
 ### - FORMER HONOURS AND PHD STUDENTS -
