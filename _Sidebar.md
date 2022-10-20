@@ -18,6 +18,8 @@
 
 [Research Study: Perception, Comprehension and Implementation: Confidence in Communicating STEM Among Early Childhood Educators](https://github.com/alintheopen/SCOPE/wiki/Research-Study:-Perception,-Comprehension-and-Implementation:-Confidence-in-Communicating-STEM-Among-Early-Childhood-Educators)
 
+[Research Study: How do policy, curriculum and research inform teaching practice in Australian secondary schools?](https://gfirmer.github.io/Chem-Ed-Doctorate/)
+
 [Evaluation of the student perception of student-demonstrator interactions in undergraduate online chemistry laboratory courses](https://github.com/alintheopen/SCOPE/issues/14)
 
 [Evaluation of Physical and Virtual Kickstart Spectroscopy Programs](https://github.com/alintheopen/SCOPE/issues/12)
