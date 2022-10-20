@@ -1,35 +1,16 @@
-Can each person please put in here a introduction (in the third person, similar to what we did for LabArchives). You can add a photo but if you wish not to that is OK.
-
-I’ll explain this more in the group meeting on Tuesday 10th
-
-### Kymberley Scroggie
-<img src="https://user-images.githubusercontent.com/61669512/76715635-530ca080-6781-11ea-9d71-16ae82ad3483.jpg" width="250">
-
-
-Kymberley is primarily involved in the Breaking Good Project. As a coordinator she helps in the organisation of the program. Currently, she is conducting a literature review on overprices medicines which will be used to identify possible medicines that can be the basis of new Breaking Good projects and is finalising the GitHub for Breaking Good. An organic chemist Kymberley is also working on the synthesis of anti-malarial compounds and is involved in Open Source Malaria. Outside of the University, Kymberley is an avid hiker having spent 5 months last year living out of a backpack and hiking over 3000 kms of the Pacific Crest Trail! She loves animals, in particular ducks, and plants and lives to eat.
-
-### Ellie Downing
-<img src="https://avatars3.githubusercontent.com/u/61718830?s=460&v=4" alt="Ellie Downing" width="250">
-
-
-Ellie is a science communicator and museum educator, with a research focus on experiences and expectations of science within the museum context. Her research aims to demonstrate the capacity of science communication to achieve non-science related goals, and finding innovative ways to make science meaningful and accessible for non-scientifically inclined audiences. Her PhD is exploring how to communicate ‘bad science news’, such as climate change, in a way that builds communities.
-
-
-### Genevieve Firmer
-
-
-Before joining the SCOPE team, Genevieve worked as a science teacher (specialising in senior chemistry and biology) and senior curriculum coordinator in the Northern Territory. Her research centres around creating an open-access platform which allows secondary chemistry teachers and researchers to access, share and peer-review evidence-based learning and assessment resources. Genevieve is passionate about making learning fun and relevant to her students through meaningful hands-on activities, student-directed project-based learning and giving students opportunities to engage with genuine scientific inquiry. She wants to learn more about creating positive learning environment for Aboriginal and Torres Strait Islander students in particular, and find ways to meaningfully bring Aboriginal and Torres Strait histories and cultures into the science curriculum. Outside of her professional life, you can usually find Genevieve four-wheel driving, camping, hiking, climbing - or just reading at home all day.
-
-
-### Sebastian Leach
-
-Sebastian completed his Honour’s project (Hons. class I) in 2020 with Alice. His project [(linked here)](https://github.com/alintheopen/SCOPE/wiki/Research-Study:-What-are-teachers-missing%3F-Assessing-availability-and-quality-of-educational-resources-within-high-school-science-classrooms-in-Australia-to-develop-teaching-tools) involved two parts. For the first part, he surveyed high school science teachers on their available classroom resources, and the strategies they employed and analysed these findings under the lens of equity. For the second part, he reviewed specific methods for chemistry education at a distance. Currently, he is pursuing his Masters of Teaching (Secondary) and is set to graduate as a fully fledged biology and chemistry teacher by 2022. 
 
 
 ### Hung Duong
 
 Hung is a PhD student in organic chemistry and chemistry education research. His organic chemistry research focuses on open source drug discovery of the neglected tropical disease Mycetoma where he spends time in the lab synthesising novel molecules for biological evaluation. As part of the Open Source Mycetoma group, he also gets to openly collaborate with other researchers around the globe. He is particularly interested in ways to communicate his drug discovery research to raise awareness and garner public support for neglected tropical diseases like Mycetoma. His chemistry education research as part of Breaking Good project looks at effective student engagement through outreach Chemistry activities, via in-person and online delivery modes.
 
+### Olivia McRae
+
+
+### Genevieve Firmer
+
+
+Before joining the SCOPE team, Genevieve worked as a science teacher (specialising in senior chemistry and biology) and senior curriculum coordinator in the Northern Territory. Her research centres around creating an open-access platform which allows secondary chemistry teachers and researchers to access, share and peer-review evidence-based learning and assessment resources. Genevieve is passionate about making learning fun and relevant to her students through meaningful hands-on activities, student-directed project-based learning and giving students opportunities to engage with genuine scientific inquiry. She wants to learn more about creating positive learning environment for Aboriginal and Torres Strait Islander students in particular, and find ways to meaningfully bring Aboriginal and Torres Strait histories and cultures into the science curriculum. Outside of her professional life, you can usually find Genevieve four-wheel driving, camping, hiking, climbing - or just reading at home all day.
 
 ### Klementine Burrell-Sander 
 
@@ -41,3 +22,24 @@ Klementine completed her Honours (Class I) in the SCOPE and Rutledge groups in 2
 ### Thant Sin Phway
 
 Thant Sin Phway is completing her Honours in the SCOPE Group with Alice from August 2021 to June 2022. Her research is part of the bigger project [‘Learning By Doing’](https://lbdscience.com/), which aims to design, implement, and assess citizen science learning programs and frameworks for primary and secondary school students. Her project has two parts, and the first is to identify learning outcomes and impacts for students in engaging them with citizen science. Secondly, it is to find out how citizen science programs in schools can be evaluated and assess students’ learning. 
+
+# Some of the amazing people we've worked with :
+
+### Dr Kymberley Scroggie
+<img src="https://user-images.githubusercontent.com/61669512/76715635-530ca080-6781-11ea-9d71-16ae82ad3483.jpg" width="250">
+
+
+Kymberley is primarily involved in the Breaking Good Project. As a coordinator she helps in the organisation of the program. Currently, she is conducting a literature review on overprices medicines which will be used to identify possible medicines that can be the basis of new Breaking Good projects and is finalising the GitHub for Breaking Good. An organic chemist Kymberley is also working on the synthesis of anti-malarial compounds and is involved in Open Source Malaria. Outside of the University, Kymberley is an avid hiker having spent 5 months last year living out of a backpack and hiking over 3000 kms of the Pacific Crest Trail! She loves animals, in particular ducks, and plants and lives to eat.
+
+### Ellie Downing
+<img src="https://avatars3.githubusercontent.com/u/61718830?s=460&v=4" alt="Ellie Downing" width="250">
+
+
+Ellie is a science communicator and museum educator, with a research focus on experiences and expectations of science within the museum context. Her research aims to demonstrate the capacity of science communication to achieve non-science related goals, and finding innovative ways to make science meaningful and accessible for non-scientifically inclined audiences. Her PhD is exploring how to communicate ‘bad science news’, such as climate change, in a way that builds communities.
+
+### Sebastian Leach
+
+Sebastian completed his Honour’s project (Hons. class I) in 2020 with Alice. His project [(linked here)](https://github.com/alintheopen/SCOPE/wiki/Research-Study:-What-are-teachers-missing%3F-Assessing-availability-and-quality-of-educational-resources-within-high-school-science-classrooms-in-Australia-to-develop-teaching-tools) involved two parts. For the first part, he surveyed high school science teachers on their available classroom resources, and the strategies they employed and analysed these findings under the lens of equity. For the second part, he reviewed specific methods for chemistry education at a distance. Currently, he is pursuing his Masters of Teaching (Secondary) and is set to graduate as a fully fledged biology and chemistry teacher by 2022. 
+
+
+
