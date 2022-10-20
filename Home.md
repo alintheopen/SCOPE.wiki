@@ -6,4 +6,3 @@ Our work spans **S**cience, **C**ommunication, **O**utreach, **P**articipation a
 
 You can read about some of our work using the table of contents on the right side of the wiki screen.
 
-You can follow us at [@SCOPE_RG](https://twitter.com/SCOPE_RG) on Twitter.
