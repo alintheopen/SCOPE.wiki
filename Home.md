@@ -6,3 +6,14 @@ Our work spans **S**cience, **C**ommunication, **O**utreach, **P**articipation a
 
 You can read about some of our work using the table of contents on the right side of the wiki screen.
 
+Some broad examples of the work we do:
+
+* [Synthetic Chemistry: Making new medicines](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie)
+* [Open-Access Science: Pioneering new methods for sharing research in real-time](https://github.com/alintheopen/SCOPE/projects/9)
+* [Evaluating University Outreach programs](https://github.com/alintheopen/SCOPE/issues/12)
+* [Evaluating Public Outreach Events](https://github.com/alintheopen/SCOPE/wiki/Research-Study:-Public-Perceptions-of-Science-and-Experiences-of-Online-Science-Events)
+* [Citizen Science](https://github.com/alintheopen/SCOPE/wiki/Breaking-Good)
+* [Developing & Evaluating Creative Ways of Communicating Science](https://live-from-the-lab.com/)
+* [Developing & Evaluating Creative ways of Teaching Science](https://github.com/alintheopen/SCOPE/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22SOUNDING+OUT+SCIENCE%3A+THE+SONAPHOR+AND+ELECTRONIC+SOUND+DESIGN+AS+A+LEARNING+TOOL+IN+SECONDARY+SCIENCE%22)
+* Investigating education in [early childhood](https://github.com/alintheopen/SCOPE/wiki/Research-Study:-Perception,-Comprehension-and-Implementation:-Confidence-in-Communicating-STEM-Among-Early-Childhood-Educators), [school](https://github.com/alintheopen/SCOPE/wiki/Research-Study:-What-are-teachers-missing%3F-Assessing-availability-and-quality-of-educational-resources-within-high-school-science-classrooms-in-Australia-to-develop-teaching-tools) and [tertiary settings](https://github.com/alintheopen/SCOPE/issues/14)
+
