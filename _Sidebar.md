@@ -6,9 +6,20 @@
 [Join our Team](https://github.com/alintheopen/SCOPE/wiki/Join-Our-Team)
 
 # Current Projects
+
+[Live from the Lab](https://live-from-the-lab.com/)
+
+[Nanosonic Stories](https://github.com/alintheopen/SCOPE/projects/7)
+
 [Breaking Good Project](https://github.com/alintheopen/SCOPE/wiki/Breaking-Good)
 
 [E$$ENTIAL MEDICINE$](https://github.com/alintheopen/SCOPE/wiki/E$$ENTIAL-MEDICINE$)
+
+[Lines of Best Fit](https://www.facebook.com/linesofbestfit)
+
+[Learning By Doing](https://lbdscience.com/)
+
+[Research Study: How do policy, curriculum and research inform teaching practice in Australian secondary schools?](https://gfirmer.github.io/Chem-Ed-Doctorate/)
 
 [Research Study: What are teachers missing? Assessing availability and quality of educational resources within high school science classrooms in Australia to develop teaching tools](https://github.com/alintheopen/SCOPE/wiki/Research-Study:-What-are-teachers-missing%3F-Assessing-availability-and-quality-of-educational-resources-within-high-school-science-classrooms-in-Australia-to-develop-teaching-tools)
 
@@ -17,8 +28,6 @@
 [Research Study: Public Perceptions of Science and Experiences of Online Science Events](https://github.com/alintheopen/SCOPE/wiki/Research-Study:-Public-Perceptions-of-Science-and-Experiences-of-Online-Science-Events)
 
 [Research Study: Perception, Comprehension and Implementation: Confidence in Communicating STEM Among Early Childhood Educators](https://github.com/alintheopen/SCOPE/wiki/Research-Study:-Perception,-Comprehension-and-Implementation:-Confidence-in-Communicating-STEM-Among-Early-Childhood-Educators)
-
-[Research Study: How do policy, curriculum and research inform teaching practice in Australian secondary schools?](https://gfirmer.github.io/Chem-Ed-Doctorate/)
 
 [Evaluation of the student perception of student-demonstrator interactions in undergraduate online chemistry laboratory courses](https://github.com/alintheopen/SCOPE/issues/14)
 
