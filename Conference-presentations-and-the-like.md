@@ -8,8 +8,6 @@ Raising a scientifically literate and culturally competent population: are senio
 
 The 'Sonaphor' as a tool for secondary science education using sound - **<u>Alice Motion</u>**, Alexis Weaver, Genevieve Firmer, Chiara O'Reilly, Daniel Yeadon, Jadey O'Reagen (Talk)
 
-Sonaphors
-
 **RACI Congress**
 
 [Making Molecules That Matter: Fighting Mycetoma in The Undergraduate Laboratory](https://github.com/alintheopen/SCOPE/files/8149680/Scroggie_Abstract_RACI2022.pdf) - **<u>Kymberley R. Scroggie</u>**, Shane Wilkinson, Ma Jingyi, Julius Adamson, Hung Phat Duong, Genevieve Firmer, Sebastian Leach, Matthew H. Todd, Wendy van de Sande and Alice Motion (submitted, talk)
