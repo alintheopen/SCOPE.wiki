@@ -5,7 +5,7 @@
 
 [Join our Team](https://github.com/alintheopen/SCOPE/wiki/Join-Our-Team)
 
-# Projects
+# Current Projects
 [Breaking Good Project](https://github.com/alintheopen/SCOPE/wiki/Breaking-Good)
 
 [E$$ENTIAL MEDICINE$](https://github.com/alintheopen/SCOPE/wiki/E$$ENTIAL-MEDICINE$)
@@ -23,6 +23,17 @@
 [Evaluation of the student perception of student-demonstrator interactions in undergraduate online chemistry laboratory courses](https://github.com/alintheopen/SCOPE/issues/14)
 
 [Evaluation of Physical and Virtual Kickstart Spectroscopy Programs](https://github.com/alintheopen/SCOPE/issues/12)
+
+
+# Completed Projects
+
+Honours Project: Thant Sin Phway (Sinn)
+
+Honours Project: Klementine Burrell - Sander
+
+Honours Project: Ciara Kenneally
+
+Honours Project: Sebastian Leach
 
 [GitHub as an electronic laboratory notebook for real-time collaboration and open access ](https://github.com/alintheopen/SCOPE/projects/9)
 
