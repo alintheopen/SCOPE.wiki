@@ -8,7 +8,7 @@ You can read about some of our work using the table of contents on the right sid
 
 Some broad examples of the work we do:
 
-* [Synthetic Chemistry: Making new medicines](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie)
+* [Synthetic Chemistry: Making new medicines](https://github.com/KlementineJBS/USYD_PhD_ELN)
 * [Open-Access Science: Pioneering new methods for sharing research in real-time](https://github.com/alintheopen/SCOPE/projects/9)
 * [Evaluating University Outreach programs](https://github.com/alintheopen/SCOPE/issues/12)
 * [Evaluating Public Outreach Events](https://github.com/alintheopen/SCOPE/wiki/Research-Study:-Public-Perceptions-of-Science-and-Experiences-of-Online-Science-Events)
