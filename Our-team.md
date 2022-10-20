@@ -15,6 +15,7 @@ Hung is a PhD student in organic chemistry and chemistry education research. His
 
 ### Genevieve Firmer
 
+![futureanything_sept_028_c_lowres](https://user-images.githubusercontent.com/68259575/197078456-acf0057c-2650-4522-baa1-c2f06adaffb5.jpg)
 
 Before joining the SCOPE team, Genevieve worked as a science teacher (specialising in senior chemistry and biology) and senior curriculum coordinator in the Northern Territory. Her research centres around creating an open-access platform which allows secondary chemistry teachers and researchers to access, share and peer-review evidence-based learning and assessment resources. Genevieve is passionate about making learning fun and relevant to her students through meaningful hands-on activities, student-directed project-based learning and giving students opportunities to engage with genuine scientific inquiry. She wants to learn more about creating positive learning environment for Aboriginal and Torres Strait Islander students in particular, and find ways to meaningfully bring Aboriginal and Torres Strait histories and cultures into the science curriculum. Outside of her professional life, you can usually find Genevieve four-wheel driving, camping, hiking, climbing - or just reading at home all day.
 
