@@ -34,10 +34,12 @@ Klementine completed her Honours (Class I) in the SCOPE and Rutledge groups in 2
 <img src="https://user-images.githubusercontent.com/61669512/76715635-530ca080-6781-11ea-9d71-16ae82ad3483.jpg" width="250">
 
 
-Kymberley is primarily involved in the Breaking Good Project. As a coordinator she helps in the organisation of the program. Currently, she is conducting a literature review on overprices medicines which will be used to identify possible medicines that can be the basis of new Breaking Good projects and is finalising the GitHub for Breaking Good. An organic chemist Kymberley is also working on the synthesis of anti-malarial compounds and is involved in Open Source Malaria. Outside of the University, Kymberley is an avid hiker having spent 5 months last year living out of a backpack and hiking over 3000 kms of the Pacific Crest Trail! She loves animals, in particular ducks, and plants and lives to eat.
+Kymberley is primarily involved in the [Breaking Good Project](https://www.breakinggoodproject.com/). As a coordinator she helps in the organisation of the program. Currently, she is conducting a literature review on overprices medicines which will be used to identify possible medicines that can be the basis of new Breaking Good projects and is finalising the GitHub for Breaking Good. An organic chemist Kymberley is also working on the [synthesis of anti-malarial compounds](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie) and is involved in Open Source Malaria. Outside of the University, Kymberley is an avid hiker having spent 5 months last year living out of a backpack and hiking over 3000 kms of the Pacific Crest Trail! She loves animals, in particular ducks, and plants and lives to eat.
 
 
 ### Dr Yaela Golumbic
+
+Dr. Yaela Golumbic wass a research fellow at the University of Sydney and lead the [Learning by Doing](https://lbdscience.com/) research and management. Her research emphasizes on citizen science as a way for enhancing public engagement with science, making science accessible and relevant to peoples’ day-to-day lives, and creating a dialogue between scientists and publics. Yaela is now the Head of Citizen Science Research at The Steinhardt Museum of Natural History in Tel Aviv. You can find Yaela on [LinkedIn](https://www.linkedin.com/in/yaela-golumbic/), [Twitter](https://twitter.com/yaelago1) and [ResearchGate](https://www.researchgate.net/profile/Yaela-Golumbic).
 
 ### - FORMER HONOURS AND PHD STUDENTS -
 
