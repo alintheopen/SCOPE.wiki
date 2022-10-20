@@ -25,13 +25,9 @@ Before joining the SCOPE team, Genevieve worked as a science teacher (specialisi
 Klementine completed her Honours (Class I) in the SCOPE and Rutledge groups in 2021 and is now pursuing a PhD across both groups. Her project has two main components, with the first being the synthesis of novel anti-tubercular agents as part of the [Open Source TB](https://github.com/OpenSourceTB) project, and the second being social network analysis of the broader open source drug discovery community, which includes [Open Source Antibiotics](https://github.com/opensourceantibiotics), [Open Source Malaria](https://github.com/opensourcemalaria) and [Open Source Mycetoma](https://github.com/opensourcemycetoma). All of Klementine’s research is open access and can be found [here](https://github.com/KlementineJBS/USYD_PhD_ELN). Klementine enjoys creating new gluten free baked goods, reading and trying to make friends with every cat she meets. Follow her on [Twitter](https://twitter.com/Klemistry) to find out more about her work. 
 
 
-### Thant Sin Phway
-
-Thant Sin Phway is completing her Honours in the SCOPE Group with Alice from August 2021 to June 2022. Her research is part of the bigger project [‘Learning By Doing’](https://lbdscience.com/), which aims to design, implement, and assess citizen science learning programs and frameworks for primary and secondary school students. Her project has two parts, and the first is to identify learning outcomes and impacts for students in engaging them with citizen science. Secondly, it is to find out how citizen science programs in schools can be evaluated and assess students’ learning. 
-
 # Some of amazing people we've worked with and what they're up to now:
 
-### Former Postdocs
+### - FORMER POSTDOCS -
 
 ### Dr Kymberley Scroggie
 <img src="https://user-images.githubusercontent.com/61669512/76715635-530ca080-6781-11ea-9d71-16ae82ad3483.jpg" width="250">
@@ -42,11 +38,18 @@ Kymberley is primarily involved in the Breaking Good Project. As a coordinator s
 
 ### Dr Yaela Golumbic
 
-### FORMER HONOURS AND PHD STUDENTS
+### - FORMER HONOURS AND PHD STUDENTS -
+
+### Thant Sin Phway
+
+Thant Sin Phway is completing her Honours in the SCOPE Group with Alice from August 2021 to June 2022. Her research is part of the bigger project [‘Learning By Doing’](https://lbdscience.com/), which aims to design, implement, and assess citizen science learning programs and frameworks for primary and secondary school students. Her project has two parts, and the first is to identify learning outcomes and impacts for students in engaging them with citizen science. Secondly, it is to find out how citizen science programs in schools can be evaluated and assess students’ learning. 
+
 
 ### Sebastian Leach
 
 Sebastian completed his Honour’s project (Hons. class I) in 2020 with Alice. His project [(linked here)](https://github.com/alintheopen/SCOPE/wiki/Research-Study:-What-are-teachers-missing%3F-Assessing-availability-and-quality-of-educational-resources-within-high-school-science-classrooms-in-Australia-to-develop-teaching-tools) involved two parts. For the first part, he surveyed high school science teachers on their available classroom resources, and the strategies they employed and analysed these findings under the lens of equity. For the second part, he reviewed specific methods for chemistry education at a distance. Currently, he is pursuing his Masters of Teaching (Secondary) and is set to graduate as a fully fledged biology and chemistry teacher by 2022. 
+
+### Ciara Kenneally
 
 
 ### Ellie Downing
