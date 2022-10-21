@@ -6,6 +6,9 @@ Scroll through to see work the SCOPE Group has presented conferences and seminar
 
 **Keynote**: Citizen Science as a Catalyst for Science Democratisation, **<u>Alice Motion</u>**
 
+**Curtin University**
+
+TITLE **<u>Alice Motion</u>**
 
 **ASERA**
 
