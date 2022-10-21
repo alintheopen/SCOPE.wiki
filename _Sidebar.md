@@ -61,7 +61,7 @@ Honours Project: Sebastian Leach
 # Publications and Presentations
 [Peer Reviewed Publications](https://github.com/alintheopen/SCOPE/wiki/Peer-Reviewed-Publications)
 
-[Conference Presentations](https://github.com/alintheopen/SCOPE/wiki/Conference-presentations)
+[Talks and Presentations](https://github.com/alintheopen/SCOPE/wiki/Conference-presentations)
 
 [Workshops](https://github.com/alintheopen/SCOPE/wiki/Workshops)
 
