@@ -4,11 +4,11 @@ Scroll through to see work the SCOPE Group has presented conferences and seminar
 
 **ACSME, September**
 
-**Keynote**: Citizen Science as a Catalyst for Science Democratisation, **<u>Alice Motion</u>**
+**Keynote**: C_itizen Science as a Catalyst for Science Democratisation_, **<u>Alice Motion</u>**
 
 **Science Summit at United Nations General Assembly 77, September**
 
-_Non-profit organizations as drivers of Science Outreach and Citizen Empowerment _ Convened by Lecturers without Borders, **Alice Motion**, Short pre-recorded presentation on Breaking Good followed by panel discussion
+_Non-profit organizations as drivers of Science Outreach and Citizen Empowerment_ Convened by Lecturers without Borders, **Alice Motion**, Short pre-recorded presentation on Breaking Good followed by panel discussion
 
 **Curtin University, September**
 
