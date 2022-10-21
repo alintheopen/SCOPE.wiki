@@ -2,6 +2,11 @@ Scroll through to see work the SCOPE Group has presented conferences and seminar
 
 # 2022
 
+**ACSME**
+
+**Keynote**: Citizen Science as a Catalyst for Science Democratisation, **<u>Alice Motion</u>**
+
+
 **ASERA**
 
 Raising a scientifically literate and culturally competent population: are senior chemistry courses in Australia up the the task? **<u>Genevieve Firmer</u>**, Alice Motion, Siggi Schmid (Talk)
