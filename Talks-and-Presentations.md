@@ -8,7 +8,7 @@ Scroll through to see work the SCOPE Group has presented conferences and seminar
 
 **Curtin University**
 
-TITLE **<u>Alice Motion</u>**
+Sounding Out Science - Music, Sound and Storytelling to Teach and Share Science, **<u>Alice Motion</u>**
 
 **ASERA**
 
