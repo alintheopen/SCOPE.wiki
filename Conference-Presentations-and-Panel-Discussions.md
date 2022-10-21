@@ -2,7 +2,9 @@ Scroll through to see work the SCOPE Group has presented conferences and seminar
 
 # 2022
 
-**ACSME, September**
+### September
+
+**ACSME**
 
 **Keynote**: _Citizen Science as a Catalyst for Science Democratisation_, **<u>Alice Motion</u>**
 
