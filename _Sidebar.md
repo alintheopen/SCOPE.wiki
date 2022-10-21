@@ -61,7 +61,9 @@ Honours Project: Sebastian Leach
 # Publications and Presentations
 [Peer Reviewed Publications](https://github.com/alintheopen/SCOPE/wiki/Peer-Reviewed-Publications)
 
-[Conference presentations and the like](https://github.com/alintheopen/SCOPE/wiki/Conference-presentations-and-the-like)
+[Conference Presentations](https://github.com/alintheopen/SCOPE/wiki/Conference-presentations)
+
+[Workshops](https://github.com/alintheopen/SCOPE/wiki/Workshops)
 
 # Resources
 [Teaching Science Students to Communicate: A Practical Guide](https://github.com/alintheopen/SCOPE/wiki/Teaching-Science-Students-to-Communicate:-A-Practical-Guide--(SCOPE-Group-Resources-to-Accompany-Book-Chapters))
