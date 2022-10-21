@@ -25,6 +25,10 @@ Before joining the SCOPE team, Genevieve worked as a science teacher (specialisi
 
 Klementine completed her Honours (Class I) in the SCOPE and Rutledge groups in 2021 and is now pursuing a PhD across both groups. Her project has two main components, with the first being the synthesis of novel anti-tubercular agents as part of the [Open Source TB](https://github.com/OpenSourceTB) project, and the second being social network analysis of the broader open source drug discovery community, which includes [Open Source Antibiotics](https://github.com/opensourceantibiotics), [Open Source Malaria](https://github.com/opensourcemalaria) and [Open Source Mycetoma](https://github.com/opensourcemycetoma). All of Klementine’s research is open access and can be found [here](https://github.com/KlementineJBS/USYD_PhD_ELN). Klementine enjoys creating new gluten free baked goods, reading and trying to make friends with every cat she meets. Follow her on [Twitter](https://twitter.com/Klemistry) to find out more about her work. 
 
+#Current Collaborators
+
+### Alexis Weaver
+
 
 # Some of amazing people we've worked with and what they're up to now:
 
