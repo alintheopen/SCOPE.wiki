@@ -8,19 +8,15 @@ Scroll through to see work the SCOPE Group has presented conferences and seminar
 
 **Keynote**: _Citizen Science as a Catalyst for Science Democratisation_, **<u>Alice Motion</u>**
 
-**Science Summit at United Nations General Assembly 77, September**
+**Science Summit at United Nations General Assembly 77**
 
 _Non-profit organizations as drivers of Science Outreach and Citizen Empowerment_ Convened by Lecturers without Borders, **Alice Motion**, Short pre-recorded presentation on Breaking Good followed by panel discussion
 
-**Curtin University, September**
+**Curtin University**
 
 Sounding Out Science - Music, Sound and Storytelling to Teach and Share Science, **<u>Alice Motion</u>**
 
-**ASERA**
-
-Raising a scientifically literate and culturally competent population: are senior chemistry courses in Australia up the the task? **<u>Genevieve Firmer</u>**, Alice Motion, Siggi Schmid (Talk)
-
-The 'Sonaphor' as a tool for secondary science education using sound - **<u>Alice Motion</u>**, Alexis Weaver, Genevieve Firmer, Chiara O'Reilly, Daniel Yeadon, Jadey O'Reagen (Talk)
+### July
 
 **RACI Congress**
 
@@ -31,6 +27,15 @@ Raising the Next Generation of Chemists: Are Australian senior secondary courses
 Sounding Out Science: Exploring Sound Design in Secondary Science Education - **<u>Alice Motion</u>**, Alexis Weaver, Genevieve Firmer, Chiara O'Reilly, Daniel Yeadon, Jadey O'Reagen (Talk)
 
 [Real-time collaboration using GitHub as an open-access electronic laboratory notebook](https://github.com/alintheopen/SCOPE/issues/23) - **<u>Klementine Burrell-Sander<u>**, Kymberley Scroggie, Peter Rutledge, Alice Motion (Poster)
+
+### June
+
+**ASERA**
+
+Raising a scientifically literate and culturally competent population: are senior chemistry courses in Australia up the the task? **<u>Genevieve Firmer</u>**, Alice Motion, Siggi Schmid (Talk)
+
+The 'Sonaphor' as a tool for secondary science education using sound - **<u>Alice Motion</u>**, Alexis Weaver, Genevieve Firmer, Chiara O'Reilly, Daniel Yeadon, Jadey O'Reagen (Talk)
+
 
 
 # 2021
