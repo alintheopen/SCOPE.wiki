@@ -6,21 +6,21 @@ Scroll through to see work the SCOPE Group has presented conferences and seminar
 
 **ACSME**
 
-**Keynote**: _Citizen Science as a Catalyst for Science Democratisation_, **<u>Alice Motion</u>**
+_Citizen Science as a Catalyst for Science Democratisation_, **<u>Alice Motion</u>** (Keynote Lecture)
 
 **Science Summit at United Nations General Assembly 77**
 
-_Non-profit organizations as drivers of Science Outreach and Citizen Empowerment_ Convened by Lecturers without Borders, **Alice Motion**, Short pre-recorded presentation on Breaking Good followed by panel discussion
+_Non-profit organizations as drivers of Science Outreach and Citizen Empowerment_ Convened by Lecturers without Borders, **<u>Alice Motion</u>**, (Short Pre-recorded Presentation on Breaking Good followed by Panel Discussion)
 
 **Curtin University**
 
-Sounding Out Science - Music, Sound and Storytelling to Teach and Share Science, **<u>Alice Motion</u>**
+Sounding Out Science - Music, Sound and Storytelling to Teach and Share Science, **<u>Alice Motion</u>** (Talk)
 
 ### July
 
 **RACI Congress**
 
-[Making Molecules That Matter: Fighting Mycetoma in The Undergraduate Laboratory](https://github.com/alintheopen/SCOPE/files/8149680/Scroggie_Abstract_RACI2022.pdf) - **<u>Kymberley R. Scroggie</u>**, Shane Wilkinson, Ma Jingyi, Julius Adamson, Hung Phat Duong, Genevieve Firmer, Sebastian Leach, Matthew H. Todd, Wendy van de Sande and Alice Motion (submitted, talk)
+[Making Molecules That Matter: Fighting Mycetoma in The Undergraduate Laboratory](https://github.com/alintheopen/SCOPE/files/8149680/Scroggie_Abstract_RACI2022.pdf) - **<u>Kymberley R. Scroggie</u>**, Shane Wilkinson, Ma Jingyi, Julius Adamson, Hung Phat Duong, Genevieve Firmer, Sebastian Leach, Matthew H. Todd, Wendy van de Sande and Alice Motion (Talk)
 
 Raising the Next Generation of Chemists: Are Australian senior secondary courses adequate? - **<u>Genevieve Firmer</u>**, Alice Motion, Siggi Schmid (Talk)
 
