@@ -1,4 +1,4 @@
-Scroll through to see work the SCOPE Group has presented conferences and seminars etc.
+Scroll through to see work the SCOPE Group has presented at conferences, seminars etc
 
 # 2022
 
