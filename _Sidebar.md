@@ -55,11 +55,10 @@ Honours Project: Sebastian Leach
 
 [Past Events](https://github.com/alintheopen/SCOPE/wiki/Past-Events)
 
-
-
-
 # Publications and Presentations
 [Peer Reviewed Publications](https://github.com/alintheopen/SCOPE/wiki/Peer-Reviewed-Publications)
+
+[Conference Presentations](https://github.com/alintheopen/SCOPE/wiki/Conference-Presentations)
 
 [Talks and Presentations](https://github.com/alintheopen/SCOPE/wiki/Talks-and-Presentations)
 
