@@ -1,6 +1,6 @@
 # SCOPE Group and Collaborations (18: 12 journal articles and 6 book chapters)
 
-**Refereed Journal Articles (12: 12 published, 0 accepted)**
+**Refereed Journal Articles (12)**
 **bold** denotes first author, _italics_ denotes corresponding author
 
 _**Golumbic, Y.N.**_, Motion, A., Chau, A., Choi, L., D'Silva, D., Ho, J., Nielsen, M., Shi, K., Son, C.D., Wu, O., Zhang, S., Zheng, D. and Scroggie, K.R. **Self-Reflection Promotes Learning in Citizen Science and Serves as an Effective Assessment Tool,** _Computers & Education Open_ Volume 3, 2022, 100104. DOI: [https://doi.org/10.1016/j.caeo.2022.100104](https://doi-org.ezproxy.library.sydney.edu.au/10.1016/j.caeo.2022.100104)
@@ -52,7 +52,7 @@ _**Pullen, R.,**_ Motion, A., Schmid, S., George-Williams, S., Wilkinson, S. & L
 
 ## Postdoc with Professor Matthew Todd (5: 4 Journal Articles, 1 Other)
 
-**Refereed Journal Articles (4: 4 published)**
+**Refereed Journal Articles (4)**
 
 **Tse, E.G.,** Aithani, L., Anderson, M., Cardoso-Silva, J., et al., **An Open Drug Discovery Competition: Experimental Validation of Predictive Models in a Series of Novel Antimalarials**, _J. Med. Chem._ 2021, 64, 22, 16450–16463. DOI: [https://doi.org/10.1021/acs.jmedchem.1c00313](https://doi.org/10.1021/acs.jmedchem.1c00313)
 
@@ -68,7 +68,7 @@ Smith, C.C., Todd, M. H., Patiny, L., Swain, C., Southan, C., Williamson, A. E. 
 
 ## PhD with Prof Matthew Gaunt (4: 2 Journal Articles, 1 book chapter, 1 Other)
 
-**Refereed Journal Articles (2: 2 published)**
+**Refereed Journal Articles (2)**
 
 **Williamson, A. E.**, Ngouansavanh, T., Pace, R. D. M., Allen, A. E.,  Cuthbertson, J. D. & _Gaunt, M. J._ **Rapid generation of complex molecular architectures using a Catalytic Enantioselective Dearomatization strategy**, _Synlett_, 2015, 27, 116–120, DOI: [10.1055/s-0035-1560514](https://www.thieme-connect.com/products/ejournals/abstract/10.1055/s-0035-1560514)
 
