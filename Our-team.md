@@ -2,7 +2,6 @@
 
 ### Larissa
 
-Larissa 
 
 # Current Students
 
@@ -23,12 +22,12 @@ Before joining the SCOPE team, Genevieve worked as a science teacher (specialisi
 
 <img src="https://user-images.githubusercontent.com/78768991/159203128-b32765d6-f4d7-4d88-b4c5-7202848defdd.jpg" alt="Klementine Burrell-Sander" width="250">
 
-Klementine completed her Honours (Class I) in the SCOPE and Rutledge groups in 2021 and is now pursuing a PhD across both groups. Her project has two main components, with the first being the synthesis of novel anti-tubercular agents as part of the [Open Source TB](https://github.com/OpenSourceTB) project, and the second being social network analysis of the broader open source drug discovery community, which includes [Open Source Antibiotics](https://github.com/opensourceantibiotics), [Open Source Malaria](https://github.com/opensourcemalaria) and [Open Source Mycetoma](https://github.com/opensourcemycetoma). All of Klementine’s research is open access and can be found [here](https://github.com/KlementineJBS/USYD_PhD_ELN). Klementine enjoys creating new gluten free baked goods, reading and trying to make friends with every cat she meets. Follow her on [Twitter](https://twitter.com/Klemistry) to find out more about her work. 
-
-# Current Collaborators
+Klementine completed her Honours (Class I) in the SCOPE and Rutledge groups in 2021 and is now pursuing a PhD across both groups. Her project has two main components, with the first being the synthesis of novel anti-tubercular agents as part of the [Open Source TB](https://github.com/OpenSourceTB) project, and the second being focused on chemistry education and the Breaking Good workshops.
+being social network analysis of the broader open source drug discovery community, which includes [Open Source Antibiotics] All of Klementine’s research is open access and can be found [here](https://github.com/KlementineJBS/USYD_PhD_ELN). Klementine enjoys creating new gluten free baked goods, reading and trying to make friends with every cat she meets. Follow her on [Twitter](https://twitter.com/Klemistry) to find out more about her work. 
 
 ### Alexis Weaver
 
+# Current Collaborators
 
 
 # Some of amazing people we've worked with and what they're up to now:
