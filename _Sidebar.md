@@ -15,7 +15,7 @@
 
 [E$$ENTIAL MEDICINE$](https://github.com/alintheopen/SCOPE/wiki/E$$ENTIAL-MEDICINE$)
 
-[Lines of Best Fit](https://www.linesofbestfit.com.au)
+[Lines of Best Fit](https://www.linesofbestfit.au)
 
 [Learning By Doing](https://lbdscience.com/)
 
