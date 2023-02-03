@@ -38,7 +38,7 @@
 
 Honours Project: Thant Sin Phway (Sinn)
 
-[Honours Project: Klementine Burrell - Sander]
+[Honours Project: Klementine Burrell Sander]
 
 Honours Project: Ciara Kenneally
 
