@@ -42,7 +42,7 @@ Honours Project: Thant Sin Phway (Sinn)
 
 [Honours Project: Klementine Burrell-Sander](https://github.com/alintheopen/SCOPE/wiki/Honours-Project:-Klementine-Burrell-Sander)
 
-Honours Project: Ciara Kenneally
+[Honours Project: Ciara Kenneally]
 
 Honours Project: Sebastian Leach
 
