@@ -11,7 +11,7 @@
 
 [Nanosonic Stories](https://github.com/alintheopen/SCOPE/projects/7)
 
-[Breaking Good Project](https://github.com/alintheopen/SCOPE/wiki/Breaking-Good)
+[Breaking Good Project](https://www.breakinggoodproject.com/)
 
 [E$$ENTIAL MEDICINE$](https://github.com/alintheopen/SCOPE/wiki/E$$ENTIAL-MEDICINE$)
 
