@@ -51,7 +51,7 @@ Dr. Yaela Golumbic wass a research fellow at the University of Sydney and lead t
 
 ### Thant Sin Phway
 
-Thant Sin Phway is completing her Honours in the SCOPE Group with Alice from August 2021 to June 2022. Her research is part of the bigger project [‘Learning By Doing’](https://lbdscience.com/), which aims to design, implement, and assess citizen science learning programs and frameworks for primary and secondary school students. Her project has two parts, and the first is to identify learning outcomes and impacts for students in engaging them with citizen science. Secondly, it is to find out how citizen science programs in schools can be evaluated and assess students’ learning. 
+Thant Sin Phway completed her Honours in the SCOPE Group with Alice in June 2022. Her research is part of the bigger project [‘Learning By Doing’](https://lbdscience.com/), which aims to design, implement, and assess citizen science learning programs and frameworks for primary and secondary school students. Her project has two parts, and the first is to identify learning outcomes and impacts for students in engaging them with citizen science. Secondly, it is to find out how citizen science programs in schools can be evaluated and assess students’ learning. 
 
 
 ### Sebastian Leach
@@ -59,7 +59,7 @@ Thant Sin Phway is completing her Honours in the SCOPE Group with Alice from Aug
 <img src="https://user-images.githubusercontent.com/68259575/197080452-edc8583d-c040-4098-95b8-43549769ad13.jpg" alt="Sebastian Leach" width="250">
 
 
-Sebastian completed his Honour’s project (Hons. class I) in 2020 with Alice. His project [(linked here)](https://github.com/alintheopen/SCOPE/wiki/Research-Study:-What-are-teachers-missing%3F-Assessing-availability-and-quality-of-educational-resources-within-high-school-science-classrooms-in-Australia-to-develop-teaching-tools) involved two parts. For the first part, he surveyed high school science teachers on their available classroom resources, and the strategies they employed and analysed these findings under the lens of equity. For the second part, he reviewed specific methods for chemistry education at a distance. Currently, he is pursuing his Masters of Teaching (Secondary) and is set to graduate as a fully fledged biology and chemistry teacher by 2022. 
+Sebastian completed his Honour’s project (Hons. class I) in 2020 with Alice. His project [(linked here)](https://github.com/alintheopen/SCOPE/wiki/Research-Study:-What-are-teachers-missing%3F-Assessing-availability-and-quality-of-educational-resources-within-high-school-science-classrooms-in-Australia-to-develop-teaching-tools) involved two parts. For the first part, he surveyed high school science teachers on their available classroom resources, and the strategies they employed and analysed these findings under the lens of equity. For the second part, he reviewed specific methods for chemistry education at a distance. He completed his Masters of Teaching (Secondary) in 2022 and is now a fully fledged biology and chemistry teacher. 
 
 ### Ciara Kenneally
 
