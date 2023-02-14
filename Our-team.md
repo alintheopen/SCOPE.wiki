@@ -1,6 +1,12 @@
 # Current Post docs
 
-### Larissa
+### Larissa Braz Sousa
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/116247445/218611829-a852abbf-4b1c-4cd0-ad8b-e62585b5deb0.JPG" alt="Larissa Braz Sousa" width="250">
+</p>
+
+Dr Larissa Braz Sousa is a Postdoctoral Research Associate in School Science Education using Citizen Science, at the University of Sydney. She leads the [Learning by Doing] (https://lbdscience.com) project, exploring citizen science as an approach to science democratisation, making scientific research more accessible and understandable. Her recent research focused on citizen science mosquito surveillance to enhance public health literacy and education outcomes. Larissa is also a science teacher from Brazil and a passionate science communicator and citizen science facilitator. She co-founded the not-for-profit [_Ferox australis_] (https://www.feroxaustralis.org) and the global citizen science initiative [Great Southern Bioblitz] (https://www.greatsouthernbioblitz.org). Larissa loves spending time outdoors with her friends and going for nature walks. 
 
 
 # Current Students
