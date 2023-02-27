@@ -1,10 +1,9 @@
 # SCOPE Group and Collaborations (19: 13 journal articles and 6 book chapters)
 
-**Refereed Journal Articles (13, 12: published, 1 accepted)**
+**Refereed Journal Articles (13)**
 **bold** denotes first author, _italics_ denotes corresponding author
 
-_Golumbic, Y.N., Scroggie, K.R.,_ Kenneally, C.R. Lin J., Blyth, M.T., Firmer, G. Rutledge, P.J., _Motion, A._ **Meet the Medicines – A crowdsourced approach to collecting and communicating information about essential medicines online,** _IJERPH (Accepted Feb 2023)_.
-
+_Golumbic, YN., Scroggie, K.R.,_ Kenneally, C.R. Lin J., Blyth, M.T., Firmer, G. Rutledge, P.J., _Motion, A._ **Meet the Medicines – A crowdsourced approach to collecting and communicating information about essential medicines online,** _International Journal of Environmental Research and Public Health._ 2023, 20(5):4242. DOI: [https://doi.org/10.3390/ijerph20054242](https://doi.org/10.3390/ijerph20054242)
 
 _**Golumbic, Y.N.**_, Motion, A., Chau, A., Choi, L., D'Silva, D., Ho, J., Nielsen, M., Shi, K., Son, C.D., Wu, O., Zhang, S., Zheng, D. and Scroggie, K.R. **Self-Reflection Promotes Learning in Citizen Science and Serves as an Effective Assessment Tool,** _Computers & Education Open_ Volume 3, 2022, 100104. DOI: [https://doi.org/10.1016/j.caeo.2022.100104](https://doi-org.ezproxy.library.sydney.edu.au/10.1016/j.caeo.2022.100104)
 
