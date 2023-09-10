@@ -30,20 +30,20 @@ George-Williams, S., Motion, A., **Pullen, R.,** Rutledge, P. J., **Schmid, S.,*
 
 **Katselas, A.**, Motion, A., O’Reilly, C., & _Neto, C._ **Chemical curiosity on campus: an Undergraduate Project on the Structure and Wettability of Natural Surfaces**,  _J Chem Ed_. 96, 9, 2019. DOI: [https://pubs.acs.org/doi/10.1021/acs.jchemed.9b00324](https://pubs.acs.org/doi/10.1021/acs.jchemed.9b00324)
 
-**Book Chapters (6: 0 published, 6 accepted)**
+**Book Chapters (6)**
 **bold** denotes first author, _italics_ denotes corresponding author
 
-_**Motion, A**_. & Wallace, L. (Accepted 2022, publication due late 2022). **Science OUTreach: a queer approach to science communication practice**. In Roberson, T., & Orthia, L (Eds), _Queering Science Communication_ (pp. xx-xx). Bristol University Press.
+_**Motion, A**_. & Wallace, L. (2023). **Science OUTreach: a queer approach to science communication practice**. In Roberson, T., & Orthia, L (Eds), _Queering Science Communication_ (pp. 203–215). Bristol University Press.
 
-_**Motion, A**_. & Sauquet, H. (Accepted 2022, publication due late 2022). **500 Queer Scientists at the Sydney Gay and Lesbian Mardi Gras**. In Roberson, T., & Orthia, L (Eds), _Queering Science Communication_ (pp. xx-xx). Bristol University Press.
+_**Motion, A**_. & Sauquet, H. (2023). **500 Queer Scientists at the Sydney Gay and Lesbian Mardi Gras**. In Roberson, T., & Orthia, L (Eds), _Queering Science Communication_ (pp. 170–172). Bristol University Press.
 
-_**Motion, A.,**_ Golumbic, Y., Pullen, R., & Rutledge, P. (Accepted 2021 publication due 2022). **One-line stories as connections between slides**. In Rowland, S., & Kuchel, L. (Eds), _Teaching Science Students to Communicate: A Practical Guide_ (pp. xx-xx). Springer.
+_**Motion, A.,**_ Golumbic, Y., Pullen, R., & Rutledge, P. (2023). **One-line stories as connections between slides**. In Rowland, S., & Kuchel, L. (Eds), _Teaching Science Students to Communicate: A Practical Guide_ (pp. 331-335). Springer.
 
-_**Motion, A.,**_ & Downing, E. (Accepted 2021 publication due 2022). **Finding your authentic voice**. In Rowland, S., & Kuchel, L. (Eds), _Teaching Science Students to Communicate: A Practical Guide_ (pp. xx-xx). Springer.
+_**Motion, A.,**_ & Downing, E. (2023). **Finding your authentic voice**. In Rowland, S., & Kuchel, L. (Eds), _Teaching Science Students to Communicate: A Practical Guide_ (pp. 383-387). Springer.
 
-_**Motion, A.,**_ Gordon, T., & Schmid, S. (Accepted 2021 publication due 2022). **Put the slides to one side - replacing static slides with a prop**. In Rowland, S., & Kuchel, L. (Eds), _Teaching Science Students to Communicate: A Practical Guide_ (pp. xx-xx). Springer.
+_**Motion, A.,**_ Gordon, T., & Schmid, S. (2023). **Put the slides to one side - replacing static slides with a prop**. In Rowland, S., & Kuchel, L. (Eds), _Teaching Science Students to Communicate: A Practical Guide_ (pp. 199-203). Springer.
 
-_**Pullen, R.,**_ Motion, A., Schmid, S., George-Williams, S., Wilkinson, S. & Leach, S. Accepted for publication (2021). **Digital tools for equitable in-person and remote chemistry learning**. In S. Szteinberg, D. Yehudit & C. Ngai (Eds.), _Digital Learning and Teaching in Chemistry._ Royal Society of Chemistry
+_**Pullen, R.,**_ Motion, A., Schmid, S., George-Williams, S., Wilkinson, S. & Leach, S. (2023). **Digital tools for equitable in-person and remote chemistry learning**. In S. Szteinberg, D. Yehudit & C. Ngai (Eds.), _Digital Learning and Teaching in Chemistry._ (pp. 249–265). Royal Society of Chemistry
 
 **Other Research Outcomes (1)**
 
