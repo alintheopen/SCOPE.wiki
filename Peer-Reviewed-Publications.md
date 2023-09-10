@@ -55,7 +55,7 @@ _**Pullen, R.,**_ Motion, A., Schmid, S., George-Williams, S., Wilkinson, S. & L
 
 **Haklay, M.,** Motion, A., Balázs, B., et al. **ECSA's Characteristics of Citizen Science**, DOI: [https://doi.org/10.5281/zenodo.3758668](https://doi.org/10.5281/zenodo.3758668)
 
-# Before SCOPE Group (7 peer reviewed journal articles or book chapters)
+# Before SCOPE Group (7: 6 peer reviewed journal articles, 1 book chapter)
 *prior to 2019 Alice published as Alice E. Williamson
 
 ## Postdoc with Professor Matthew Todd (5: 4 Journal Articles, 1 Other)
