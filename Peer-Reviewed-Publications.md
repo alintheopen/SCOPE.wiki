@@ -1,13 +1,19 @@
-# SCOPE Group and Collaborations (19: 13 journal articles and 6 book chapters)
+# SCOPE Group and Collaborations (22: 16 journal articles and 6 book chapters)
 
-**Refereed Journal Articles (13)**
+**Refereed Journal Articles (16)**
 **bold** denotes first author, _italics_ denotes corresponding author
+
+**Scroggie, K.R.,Burrell-Sander, K.J.,** Rutledge, P.J.,_Motion, A._ **GitHub as an open electronic laboratory notebook for real-time sharing of knowledge and collaboration,** _Digital Discovery_, 2023, 2, 1188–1196. DOI:[https://doi.org/10.1039/D3DD00032J](https://doi.org/10.1039/D3DD00032J)
+
+**Quinnell, R.,** _Motion, A.,_ Illingworth,S., Calyx, C., Bray, H., and Borda, A. **Citizen Science in Australian Higher Education: Emerging Learning and Research Communities,** _International Journal of Science and Mathematics Education_, 2023,31(1), 1-14. DOI: [https://doi.org/10.30722/IJISME.31.01.001](https://doi.org/10.30722/IJISME.31.01.001)
+
+**Weaver, A., Firmer, G.**, _Motion, A.,_ O'Regan, J., O'Reilly, C., & Yeadon, D. **Sounding Out Science: the Sonaphor and Electronic Sound Design as a Learning Tool in Secondary Science**, _Postdigit Sci Educ_ (2023). DOI: [https://doi.org/10.1007/s42438-022-00321-4](https://doi.org/10.1007/s42438-022-00321-4)
 
 **_Golumbic, YN.,_ Scroggie, K.R.,** Kenneally, C.R. Lin J., Blyth, M.T., Firmer, G. Rutledge, P.J., _Motion, A._ **Meet the Medicines – A crowdsourced approach to collecting and communicating information about essential medicines online,** _International Journal of Environmental Research and Public Health._ 2023, 20(5):4242. DOI: [https://doi.org/10.3390/ijerph20054242](https://doi.org/10.3390/ijerph20054242)
 
-_**Golumbic, Y.N.**_, Motion, A., Chau, A., Choi, L., D'Silva, D., Ho, J., Nielsen, M., Shi, K., Son, C.D., Wu, O., Zhang, S., Zheng, D. and Scroggie, K.R. **Self-Reflection Promotes Learning in Citizen Science and Serves as an Effective Assessment Tool,** _Computers & Education Open_ Volume 3, 2022, 100104. DOI: [https://doi.org/10.1016/j.caeo.2022.100104](https://doi-org.ezproxy.library.sydney.edu.au/10.1016/j.caeo.2022.100104)
+**Masters, A.,** Greenfield, P., Davison, C., Evans, J., Motion, A., Barrett, J., Troy, J., Constantine, K., and _Jackson Pulver, L. **Elements of Country: A First Nations-first Approach to Chemistry,** _Chemistry Teacher International,_ 2023, 5(1): pp. 29–38, DOI: [https://doi.org/10.1515/cti-2022-0055](https://doi.org/10.1515/cti-2022-0055)
 
-**Weaver, A., Firmer, G.**, _Motion, A.,_ O'Regan, J., O'Reilly, C., & Yeadon, D. **Sounding Out Science: the Sonaphor and Electronic Sound Design as a Learning Tool in Secondary Science**, _Postdigit Sci Educ_ (2022). DOI: [https://doi.org/10.1007/s42438-022-00321-4](https://doi.org/10.1007/s42438-022-00321-4)
+_**Golumbic, Y.N.**_, Motion, A., Chau, A., Choi, L., D'Silva, D., Ho, J., Nielsen, M., Shi, K., Son, C.D., Wu, O., Zhang, S., Zheng, D. and Scroggie, K.R. **Self-Reflection Promotes Learning in Citizen Science and Serves as an Effective Assessment Tool,** _Computers & Education Open_ Volume 3, 2022, 100104. DOI: [https://doi.org/10.1016/j.caeo.2022.100104](https://doi-org.ezproxy.library.sydney.edu.au/10.1016/j.caeo.2022.100104)
 
 **McRae, O.,** Downing, E., Pullen, R., O'Reilly, C., & _Motion, A._ **“Easy to join in your pyjamas”: Benefits and Barriers of Online Science Engagement at Australia’s 2020 National Science Week**, _JCOM 21_ (03), A01, 2022. DOI: [https://doi.org/10.22323/2.21030201](https://doi.org/10.22323/2.21030201)
 
