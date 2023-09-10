@@ -3,7 +3,7 @@
 **Refereed Journal Articles (16)**
 **bold** denotes first author, _italics_ denotes corresponding author
 
-**Scroggie, K.R.,Burrell-Sander, K.J.,** Rutledge, P.J.,_Motion, A._ **GitHub as an open electronic laboratory notebook for real-time sharing of knowledge and collaboration,** _Digital Discovery_, 2023, 2, 1188–1196. DOI:[https://doi.org/10.1039/D3DD00032J](https://doi.org/10.1039/D3DD00032J)
+**Scroggie, K.R., Burrell-Sander, K.J.,** Rutledge, P.J., _Motion, A._ **GitHub as an open electronic laboratory notebook for real-time sharing of knowledge and collaboration,** _Digital Discovery_, 2023, 2, 1188–1196. DOI:[https://doi.org/10.1039/D3DD00032J](https://doi.org/10.1039/D3DD00032J)
 
 **Quinnell, R.,** _Motion, A.,_ Illingworth,S., Calyx, C., Bray, H., and Borda, A. **Citizen Science in Australian Higher Education: Emerging Learning and Research Communities,** _International Journal of Science and Mathematics Education_, 2023,31(1), 1-14. DOI: [https://doi.org/10.30722/IJISME.31.01.001](https://doi.org/10.30722/IJISME.31.01.001)
 
