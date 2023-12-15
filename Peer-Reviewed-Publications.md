@@ -1,4 +1,4 @@
-# SCOPE Group and Collaborations (24: 16 journal articles and 6 book chapters)
+# SCOPE Group and Collaborations (24: 18 journal articles and 6 book chapters)
 
 **Refereed Journal Articles (18)**
 **bold** denotes first author, _italics_ denotes corresponding author
