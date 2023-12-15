@@ -4,6 +4,12 @@ Alice Motion writes a monthly column for the Royal Society of Chemistry's Chemis
 
 You can read over 40 articles [here](https://www.chemistryworld.com/alice-motion/5725.bio)
 
+* Motion, A. (2023). Setting the Chemistry Agenda. Chemistry World.
+* Motion, A. (2023). Introducing InSTEM. Chemistry World.
+* Motion, A. (2023). Catching the citizen science bug. Chemistry World.
+* Motion, A. (2023). Affirming identity in chemistry classrooms. Chemistry World.
+* Motion, A. (2023). Transforming lab coats into Cloaks for Sydney WorldPride. Chemistry World.
+* Motion, A. (2023). Composting Chemistry. Chemistry World.
 * Motion, A. (2022). The tik tok chemist. Chemistry World.
 * Motion, A. (2022). Sounding out science. Chemistry World.
 * Motion, A. (2022). A citizen science app for teaching botany. Chemistry World.
