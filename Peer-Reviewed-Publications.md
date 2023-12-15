@@ -1,9 +1,15 @@
-# SCOPE Group and Collaborations (22: 16 journal articles and 6 book chapters)
+# SCOPE Group and Collaborations (24: 16 journal articles and 6 book chapters)
 
-**Refereed Journal Articles (16)**
+**Refereed Journal Articles (18)**
 **bold** denotes first author, _italics_ denotes corresponding author
 
-**Scroggie, K.R., Burrell-Sander, K.J.,** Rutledge, P.J., _Motion, A._ **GitHub as an open electronic laboratory notebook for real-time sharing of knowledge and collaboration,** _Digital Discovery_, 2023, 2, 1188–1196. DOI:[https://doi.org/10.1039/D3DD00032J](https://doi.org/10.1039/D3DD00032J)
+_**Supalo, C**_., _Schmid, S_., 
+Bhattacharya, J., Motion, A. ** Technology solutions to support blind students in the chemistry laboratory,** _Nat Rev Chem._, 2023, 7, 823–824. DOI: https://doi.org/10.1038/s41570-023-00559-x
+
+**Preston,C**., Golumbic, Y., Kenneally, C., Phway, T. S., Braz Sousa, L., Martin, J., Rutledge, P.J., _Motion, A_. ** Citizen Science in Schools - Perceptions of Project Leaders and Teachers**, _Teaching Science_, 2023, 69, 3, 22–35, 
+https://indd.adobe.com/view/444ba3ad-1a20-471a-8bee-d86f25f46638
+
+**Scroggie, K.R., Burrell-Sander, K.J.,** Rutledge, P.J., _Motion, A._ **GitHub as an open electronic laboratory notebook for real-time sharing of knowledge and collaboration**, _Digital Discovery_, 2023, 2, 1188–1196. DOI:[https://doi.org/10.1039/D3DD00032J](https://doi.org/10.1039/D3DD00032J)
 
 **Quinnell, R.,** _Motion, A.,_ Illingworth,S., Calyx, C., Bray, H., and Borda, A. **Citizen Science in Australian Higher Education: Emerging Learning and Research Communities,** _International Journal of Science and Mathematics Education_, 2023,31(1), 1-14. DOI: [https://doi.org/10.30722/IJISME.31.01.001](https://doi.org/10.30722/IJISME.31.01.001)
 
@@ -11,7 +17,7 @@
 
 **_Golumbic, YN.,_ Scroggie, K.R.,** Kenneally, C.R. Lin J., Blyth, M.T., Firmer, G. Rutledge, P.J., _Motion, A._ **Meet the Medicines – A crowdsourced approach to collecting and communicating information about essential medicines online,** _International Journal of Environmental Research and Public Health._ 2023, 20(5):4242. DOI: [https://doi.org/10.3390/ijerph20054242](https://doi.org/10.3390/ijerph20054242)
 
-**Masters, A.,** Greenfield, P., Davison, C., Evans, J., Motion, A., Barrett, J., Troy, J., Constantine, K., and _Jackson Pulver, L. **Elements of Country: A First Nations-first Approach to Chemistry,** _Chemistry Teacher International,_ 2023, 5(1): pp. 29–38, DOI: [https://doi.org/10.1515/cti-2022-0055](https://doi.org/10.1515/cti-2022-0055)
+**Masters, A.,** Greenfield, P., Davison, C., Evans, J., Motion, A., Barrett, J., Troy, J., Constantine, K., and _Jackson Pulver, L._ **Elements of Country: A First Nations-first Approach to Chemistry,** _Chemistry Teacher International,_ 2023, 5(1): pp. 29–38, DOI: [https://doi.org/10.1515/cti-2022-0055](https://doi.org/10.1515/cti-2022-0055)
 
 _**Golumbic, Y.N.**_, Motion, A., Chau, A., Choi, L., D'Silva, D., Ho, J., Nielsen, M., Shi, K., Son, C.D., Wu, O., Zhang, S., Zheng, D. and Scroggie, K.R. **Self-Reflection Promotes Learning in Citizen Science and Serves as an Effective Assessment Tool,** _Computers & Education Open_ Volume 3, 2022, 100104. DOI: [https://doi.org/10.1016/j.caeo.2022.100104](https://doi-org.ezproxy.library.sydney.edu.au/10.1016/j.caeo.2022.100104)
 
