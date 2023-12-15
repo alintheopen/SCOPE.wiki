@@ -6,7 +6,7 @@
 _**Supalo, C**_., _Schmid, S_., 
 Bhattacharya, J., Motion, A. ** Technology solutions to support blind students in the chemistry laboratory,** _Nat Rev Chem._, 2023, 7, 823–824. DOI: https://doi.org/10.1038/s41570-023-00559-x
 
-**Preston,C**., Golumbic, Y., Kenneally, C., Phway, T. S., Braz Sousa, L., Martin, J., Rutledge, P.J., _Motion, A_. ** Citizen Science in Schools - Perceptions of Project Leaders and Teachers**, _Teaching Science_, 2023, 69, 3, 22–35, 
+**Preston, C**., Golumbic, Y., Kenneally, C., Phway, T. S., Braz Sousa, L., Martin, J., Rutledge, P.J., _Motion, A_. ** Citizen Science in Schools - Perceptions of Project Leaders and Teachers**, _Teaching Science_, 2023, 69, 3, 22–35, 
 https://indd.adobe.com/view/444ba3ad-1a20-471a-8bee-d86f25f46638
 
 **Scroggie, K.R., Burrell-Sander, K.J.,** Rutledge, P.J., _Motion, A._ **GitHub as an open electronic laboratory notebook for real-time sharing of knowledge and collaboration**, _Digital Discovery_, 2023, 2, 1188–1196. DOI:[https://doi.org/10.1039/D3DD00032J](https://doi.org/10.1039/D3DD00032J)
